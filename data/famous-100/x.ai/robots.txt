@@ -1,8 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /tools/
+Disallow: /design-system/
 
-Sitemap: https://x.ai/sitemap.xml
+Sitemap: https://spacexsi.com/sitemap.xml
 
 # Content Signals — declare AI/search usage preferences
 # See: https://contentsignals.org/
