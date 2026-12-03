@@ -3,8 +3,8 @@
   "robots_url": "https://netflix.com/robots.txt",
   "final_url": "https://www.netflix.com/robots.txt",
   "http_status": 200,
-  "bytes": 3790,
-  "fetched_at": "2026-09-17T12:11:39.000Z",
+  "bytes": 3773,
+  "fetched_at": "2026-12-03T02:16:54.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false

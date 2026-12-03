@@ -45,6 +45,7 @@ User-Agent: Google-Extended
 User-Agent: applebot
 User-Agent: PerplexityBot
 User-Agent: bingbot
+User-Agent: adidxbot
 User-Agent: Baiduspider
 Disallow: /5349
 Disallow: /AccommodationTips
@@ -675,6 +676,9 @@ Disallow: /ShowTopic
 
 User-Agent: bingbot
 Disallow: /LocationPhotoDirectLink
+
+User-Agent: adidxbot
+Disallow: /data/graphql/ws
 
 User-Agent: Baiduspider
 Disallow: /LocationPhotoDirectLink

@@ -47,7 +47,6 @@ Disallow: /help
 Disallow: /imagelibrary
 Disallow: /learnmorelayer
 Disallow: /learnmorelayertv
-Disallow: /login
 Disallow: /loginhelp
 Disallow: /loginhelp/lookup
 Disallow: /loginhelpsucess
