@@ -203,6 +203,19 @@ Disallow: */page-template-preview/
 Disallow: /v1/
 Disallow: /docs/api/
 Disallow: /app/
+Disallow: /resources
+Disallow: /hi/resources
+Disallow: /es/resources
+Disallow: /de/resources
+Disallow: /fr/resources
+Disallow: /it/resources
+Disallow: /ja/resources
+Disallow: /ko/resources
+Disallow: /pl/resources
+Disallow: /sv/resources
+Disallow: /pt/resources
+Disallow: /zh/resources
+Disallow: /nl/resources
 
 Sitemap: https://elevenlabs.io/sitemap.xml
 Sitemap: https://help.elevenlabs.io/hc/sitemap.xml

@@ -17,6 +17,22 @@
 # copy, scrape, or index any portion of the service or any content is prohibited, except as expressly permitted by Yelp.
 # If you would like to request permission to crawl or use Yelp content, contact us here: https://www.yelp.com/contact
 
+User-Agent: AdsBot-Google
+User-Agent: BingPreview
+User-Agent: Google-InspectionTool
+User-Agent: Googlebot
+User-Agent: Googlebot-Image
+User-Agent: Googlebot-Mobile
+User-Agent: Googlebot-Video
+User-Agent: LinkedInBot
+User-Agent: Mediapartners-Google
+User-Agent: STC-bot
+User-Agent: Twitterbot
+User-Agent: Yahoo! Slurp
+User-Agent: bingbot
+User-Agent: facebookexternalhit
+Allow: /events/*/browse?c=
+
 User-Agent: Google-InspectionTool
 User-Agent: Googlebot
 User-Agent: Googlebot-Image
@@ -151,6 +167,11 @@ Disallow: /csp_report_only
 Disallow: /elite?
 Disallow: /email_actions
 Disallow: /events/*/browse
+Disallow: /events/*/browse?*&c=
+Disallow: /events/*/browse?*end_date
+Disallow: /events/*/browse?*official
+Disallow: /events/*/browse?*sort_by
+Disallow: /events/*/browse?*start_date
 Disallow: /events/*/feed
 Disallow: /events/addphoto/
 Disallow: /events/cancel/

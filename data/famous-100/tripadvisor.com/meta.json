@@ -3,8 +3,8 @@
   "robots_url": "https://tripadvisor.com/robots.txt",
   "final_url": "https://www.tripadvisor.com/robots.txt",
   "http_status": 200,
-  "bytes": 22509,
-  "fetched_at": "2026-12-03T02:16:58.000Z",
+  "bytes": 22488,
+  "fetched_at": "2026-12-04T04:17:32.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false

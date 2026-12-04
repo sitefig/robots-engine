@@ -85,6 +85,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 User-agent: Bingbot
@@ -150,6 +152,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 User-agent: YandexBot
@@ -215,6 +219,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 User-agent: Baiduspider
@@ -280,6 +286,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 User-agent: OAI-Searchbot
@@ -345,6 +353,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 User-agent: ChatGPT-User
@@ -410,6 +420,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 User-agent: meta-externalagent
@@ -475,6 +487,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 User-agent: PerplexityBot
@@ -540,6 +554,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 Disallow: /rooms/
 Disallow: /experiences/
@@ -607,6 +623,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 Disallow: /rooms/
 Disallow: /experiences/
@@ -674,6 +692,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 Disallow: /rooms/
 Disallow: /experiences/
@@ -773,6 +793,8 @@ Disallow: /users/show
 Disallow: /users/profile
 Disallow: /api/v3/LandingPageStaysQuery
 Disallow: /s/*/*
+Disallow: /s?
+Disallow: /s/*?
 Disallow: /things-to-do/places
 
 Sitemap: https://www.airbnb.com/sitemap-master-index.xml.gz

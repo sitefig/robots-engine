@@ -41,6 +41,7 @@ Disallow: *bvstate=
 #Support
 Disallow: /support/community/de/
 Disallow: /support/community/
+Disallow: /community/de/
 Disallow: /support/kbdoc/*/000287599
 Disallow: /support/ips/
 Disallow: /support/*/ru/ru/
@@ -1252,4 +1253,4 @@ Sitemap: https://www.dell.com/index-video-xml-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-downloads-dell-pdfs-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-dt-sitemap.xml.gz
 
-# Last Modified on 2026 Dec 1st, 3:20AM CST
+# Last Modified on 2026 Dec 3rd, 3:20AM CST

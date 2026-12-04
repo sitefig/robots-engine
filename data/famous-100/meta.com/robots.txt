@@ -164,3 +164,4 @@ Sitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_gb.xml.gz
 Sitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_nl_nl.xml.gz
 Sitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_ja_jp.xml.gz
 Sitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_us.xml.gz
+Sitemap: https://www.meta.com/sitemap/www_meta_com_actions_sitemap_languages.xml.gz

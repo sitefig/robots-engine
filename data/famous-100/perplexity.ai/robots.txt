@@ -6,6 +6,7 @@ Disallow: /search?*/
 Disallow: /marketing/prerelease/
 Disallow: /external-edit/
 Disallow: /onboarding/
+Disallow: /cos/
 Disallow: /join/
 User-agent: Googlebot
 Disallow: /*?*q=
@@ -14,6 +15,7 @@ Disallow: /search?*/
 Disallow: /marketing/prerelease/
 Disallow: /external-edit/
 Disallow: /onboarding/
+Disallow: /cos/
 Disallow: /join/
 Sitemap: https://www.perplexity.ai/sitemap.xml
 Sitemap: https://www.perplexity.ai/help-center/sitemap.xml

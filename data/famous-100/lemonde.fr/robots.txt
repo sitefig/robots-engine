@@ -55,6 +55,7 @@ Allow: /mutuelle-sante-bien-choisir-sa-couverture/
 Allow: /prevoir-demain/
 Allow: /de-l-impact-aux-responsabilites/
 Allow: /assurance-vie-faire-les-bons-choix-par-abeille-assurances/
+Allow: /tout-savoir-sur-carrefour-bio/
 Disallow: /
 
 User-agent: Googlebot-News
@@ -1154,4 +1155,13 @@ User-agent: ProRataInc
 Disallow: /
 
 User-agent: Reflectionbot
+Disallow: /
+
+User-agent: OctenSearchBot
+Disallow: /
+
+User-agent: RiverBot
+Disallow: /
+
+User-agent: SperidLabsResearchCrawler
 Disallow: /

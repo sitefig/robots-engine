@@ -45,7 +45,6 @@ User-Agent: Google-Extended
 User-Agent: applebot
 User-Agent: PerplexityBot
 User-Agent: bingbot
-User-Agent: adidxbot
 User-Agent: Baiduspider
 Disallow: /5349
 Disallow: /AccommodationTips
