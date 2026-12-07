@@ -41,7 +41,6 @@ Disallow: *bvstate=
 #Support
 Disallow: /support/community/de/
 Disallow: /support/community/
-Disallow: /community/de/
 Disallow: /support/kbdoc/*/000287599
 Disallow: /support/ips/
 Disallow: /support/*/ru/ru/
@@ -903,6 +902,7 @@ Disallow: /en-us/dt/what-we-do/index-device.htm
 Disallow: /en-us/dt/what-we-do/index-server.htm
 Disallow: /en-us/dt/what-we-do/index-storage.htm
 Allow: /en-uk/dt/
+Allow: /en-gb/dt/
 Allow: /en-au/dt/
 Allow: /en-ca/dt/
 Allow: /en-hk/dt/
@@ -912,27 +912,28 @@ Allow: /en-my/dt/
 Allow: /en-nz/dt/
 Allow: /en-sg/dt/
 Allow: /en-us/dt/
-Allow:/fr-ca/dt/
-Allow:/zh-cn/dt/
-Allow:/ja-jp/dt/
-Allow:/de-de/dt/
-Allow:/fr-fr/dt/
-Allow:/sv-se/dt/
-Allow:/es-es/dt/
-Allow:/de-ch/dt/
-Allow:/fr-ch/dt/
-Allow:/pt-br/dt/
-Allow:/nl-nl/dt/
-Allow:/de-at/dt/
-Allow:/nl-be/dt/
-Allow:/fr-be/dt/
-Allow:/da-dk/dt/
-Allow:/it-it/dt/
-Allow:/no-no/dt/
-Allow:/pl-pl/dt/
-Allow:/zh-hk/dt/
-Allow:/zh-tw/dt/
-Allow:/ko-kr/dt/
+Allow: /fr-ca/dt/
+Allow: /zh-cn/dt/
+Allow: /ja-jp/dt/
+Allow: /de-de/dt/
+Allow: /fr-fr/dt/
+Allow: /sv-se/dt/
+Allow: /es-es/dt/
+Allow: /de-ch/dt/
+Allow: /fr-ch/dt/
+Allow: /pt-br/dt/
+Allow: /nl-nl/dt/
+Allow: /de-at/dt/
+Allow: /nl-be/dt/
+Allow: /fr-be/dt/
+Allow: /da-dk/dt/
+Allow: /it-it/dt/
+Allow: /no-no/dt/
+Allow: /pl-pl/dt/
+Allow: /zh-hk/dt/
+Allow: /zh-tw/dt/
+Allow: /ko-kr/dt/
+Allow: */lp/dt/
 Disallow: */dt/*.php$
 Disallow: */dt/*/configuration-page.htm
 Disallow: */dt/*/testing/
@@ -1253,4 +1254,4 @@ Sitemap: https://www.dell.com/index-video-xml-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-downloads-dell-pdfs-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-dt-sitemap.xml.gz
 
-# Last Modified on 2026 Dec 3rd, 3:20AM CST
+# Last Modified on 2026 Dec 7th, 2:30AM CST

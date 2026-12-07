@@ -3,8 +3,8 @@
   "robots_url": "https://datadoghq.com/robots.txt",
   "final_url": "https://www.datadoghq.com/robots.txt",
   "http_status": 200,
-  "bytes": 525,
-  "fetched_at": "2026-11-17T11:52:53.000Z",
+  "bytes": 748,
+  "fetched_at": "2026-12-07T13:25:38.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false

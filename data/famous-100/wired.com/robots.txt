@@ -49,6 +49,8 @@ User-agent: FacebookExternalHit
 User-agent: Google-InspectionTool
 User-agent: LinkedInBot
 User-agent: Pinterestbot
+User-agent: redditbot
+User-agent: Snap URL Preview Service
 User-agent: Storebot-Google
 User-agent: TikTokSpider
 User-agent: Twitterbot
@@ -79,6 +81,7 @@ User-agent: GoogleOther
 User-agent: heritrix
 User-agent: ia_archiver
 User-agent: ia_archiver-web.archive.org
+User-agent: LinkupBot
 User-agent: meta-externalagent
 User-agent: meta-externalfetcher
 User-agent: meta-webindexer
