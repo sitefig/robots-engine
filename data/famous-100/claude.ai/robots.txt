@@ -11,6 +11,10 @@ Disallow: /
 
 User-Agent: AdsBot-Google
 User-Agent: AdsBot-Google-Mobile
+Disallow: /*?artifact=
+Disallow: /*?*&artifact=
+Disallow: /*?frame=
+Disallow: /*?*&frame=
 Disallow: /artifact/
 Disallow: /artifacts/
 Disallow: /code/artifact/
@@ -26,6 +30,10 @@ User-Agent: adidxbot
 Allow: /api/desktop/
 Disallow: /api/*
 Disallow: /lti/*
+Disallow: /*?artifact=
+Disallow: /*?*&artifact=
+Disallow: /*?frame=
+Disallow: /*?*&frame=
 Disallow: /artifact/
 Disallow: /artifacts/
 Disallow: /code/artifact/

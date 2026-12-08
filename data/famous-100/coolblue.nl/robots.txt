@@ -1,5 +1,5 @@
 
-# Last refreshed: 2026-10-01T04:00:07.347Z
+# Last refreshed: 2026-12-08T08:00:07.097Z
 
 User-Agent: *
 
@@ -11,6 +11,7 @@ Sitemap: https://sitemaps.coolblue.nl/www.coolblue.nl/en/products_1.xml
 Sitemap: https://sitemaps.coolblue.nl/www.coolblue.nl/custom.xml
 Sitemap: https://www.coolblue.nl/vacatures/sitemap.xml
 Sitemap: https://www.coolblue.nl/en/vacancies/sitemap.xml
+Sitemap: https://www.coolblue.nl/energie/sitemap.xml
 Sitemap: https://sitemaps.coolblue.nl/www.coolblue.nl/nl/pages_advice_1.xml
 Sitemap: https://sitemaps.coolblue.nl/www.coolblue.nl/nl/pages_advice_2.xml
 Sitemap: https://sitemaps.coolblue.nl/www.coolblue.nl/nl/pages_corporate_1.xml
