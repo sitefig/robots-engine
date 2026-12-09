@@ -45,6 +45,13 @@ Disallow: /share/
 Disallow: /sheets/
 Disallow: /slides/
 
+User-Agent: ClaudeBot
+User-Agent: CCBot
+Allow: /api/desktop/
+Disallow: /api/*
+Disallow: /lti/*
+Disallow: /u/
+
 User-Agent: *
 Allow: /api/desktop/
 Disallow: /api/*

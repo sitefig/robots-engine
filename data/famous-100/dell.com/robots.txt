@@ -1,6 +1,5 @@
 User-agent: *
 
-
 #Temporary launch entries
 Disallow: /csbapi/unified-communication/*
 Disallow: *.less$
@@ -39,8 +38,15 @@ Disallow: *pr_rd_page=*
 Disallow: *bvstate=
 
 #Support
-Disallow: /support/community/de/
-Disallow: /support/community/
+Disallow: /support/community/en/
+Disallow: /support/community/es/
+Disallow: /support/community/fr/
+Disallow: /support/community/pt/
+Disallow: /support/community/it/
+Disallow: /support/community/ja/
+Disallow: /support/community/zh/
+Disallow: /support/community/nl/
+Disallow: /support/community/ko/
 Disallow: /support/kbdoc/*/000287599
 Disallow: /support/ips/
 Disallow: /support/*/ru/ru/
@@ -1254,4 +1260,4 @@ Sitemap: https://www.dell.com/index-video-xml-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-downloads-dell-pdfs-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-dt-sitemap.xml.gz
 
-# Last Modified on 2026 Dec 7th, 2:30AM CST
+# Last Modified on 2026 Dec 8th, 2:30AM CST

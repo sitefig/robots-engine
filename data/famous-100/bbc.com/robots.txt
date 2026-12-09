@@ -1,5 +1,5 @@
 
-# version: 2323e66fcb22a9568be0b7ab535fafcd2bf666ad
+# version: 55f7ab28faf12973c25f8bfe0a4bc49deb96b4e4
 # The BBC's Terms of Use: https://www.bbc.co.uk/terms
 # - Explain the rules for using our services
 # - Tell you what you can do with our content
@@ -50,6 +50,7 @@ Sitemap: https://www.bbc.com/sitemaps/sitemap-com-ws-topics.xml
 Sitemap: https://www.bbc.com/sitemaps/sitemap-com-ws-topics.xml
 Sitemap: https://www.bbc.com/sitemaps/world-service-homepages.xml
 Sitemap: https://www.bbc.com/sport/sitemap.xml
+Sitemap: https://www.bbc.com/storyworks/sitemap.xml
 Sitemap: https://www.bbc.com/swahili/sitemap.xml
 Sitemap: https://www.bbc.com/tajik/sitemap.xml
 Sitemap: https://www.bbc.com/turkce/sitemap.xml
