@@ -1,13 +1,10 @@
 User-agent: *
 
 #Temporary launch entries
-Disallow: /csbapi/unified-communication/*
+
 Disallow: *.less$
-Disallow: /en-ca/shop/sfc/sf/alienware-desktops
-Disallow: /en-ca/shop/sfc/sf/alienware-desktops
 Disallow: /di/idp/dwa/
 Disallow: /dci/idp/dwa/
-Disallow: /en-in/shop/pdr/
 Disallow: /buyer/
 Disallow: /en-au/outlet/*?
 Disallow: /pt-br/outlet/*?
@@ -15,8 +12,7 @@ Disallow: /zh-cn/outlet/*?
 Disallow: /post
 Disallow: */api/
 Disallow: *intake
-Disallow: *cacheKey
-
+Disallow: *cache Key
 
 #Shop
 Disallow: /*/cart/*
@@ -29,7 +25,6 @@ Disallow: */reviewselections/
 Disallow: */pdr/
 Disallow: */iserviceselection/
 Disallow: */serviceselection/
-Disallow: */cty/pdp/ispd/
 Disallow: /quote/
 Disallow: /csbapi/
 Disallow: *boomerang
@@ -535,8 +530,6 @@ Allow: /uk-ua/lp/contact-us
 Allow: /uk-ua/lp/homepage$
 Disallow: */ru-ru
 Disallow: /cs-cz/
-Disallow: /cs-cz/
-Disallow: /el-gr/
 Disallow: /el-gr/
 Disallow: /en-ae/
 Disallow: /en-af/
@@ -742,7 +735,6 @@ Disallow: /ru-tm/
 Disallow: /ru-ua
 Disallow: /ru-uz/
 Disallow: /sk-sk/
-Disallow: /sk-sk/
 Disallow: /tr-tr/
 Disallow: /uk-ua
 Disallow: /uk-ua/
@@ -862,37 +854,6 @@ Allow: /zh-hk*/lp/
 Allow: /zh-tw*/lp/
 Allow: /en-in*/lp/
 Allow: /pl-pl*/lp/
-#Learn
-Disallow: /learn/in/
-Disallow: /learn/pl/
-Disallow: /learn/au/
-Disallow: /learn/us/
-Disallow: /learn/jp/
-Disallow: /learn/ca/
-Disallow: /learn/dk/
-Disallow: /learn/at/
-Disallow: /learn/ch/
-Disallow: /learn/de/
-Disallow: /learn/ie/
-Disallow: /learn/uk/
-Disallow: /learn/es/
-Disallow: /learn/be/
-Disallow: /learn/ch/
-Disallow: /learn/fr/
-Disallow: /learn/it/
-Disallow: /learn/be/
-Disallow: /learn/nl/
-Disallow: /learn/no/
-Disallow: /learn/se/
-Disallow: /learn/pt/
-Disallow: */learn/search*
-Disallow: /learn/nz/
-Disallow: /learn/sg/
-Disallow: /learn/my/
-Disallow: /learn/kr/
-Disallow: /learn/cn/
-Disallow: /learn/hk/
-Disallow: /learn/tw/
 #Internal Search
 Disallow: /koa/vocaas/
 Disallow: /koa/search
@@ -907,80 +868,16 @@ Disallow: /en-us/dt/what-we-do/index-apex.htm
 Disallow: /en-us/dt/what-we-do/index-device.htm
 Disallow: /en-us/dt/what-we-do/index-server.htm
 Disallow: /en-us/dt/what-we-do/index-storage.htm
-Allow: /en-uk/dt/
-Allow: /en-gb/dt/
-Allow: /en-au/dt/
-Allow: /en-ca/dt/
-Allow: /en-hk/dt/
-Allow: /en-in/dt/
-Allow: /en-ie/dt/
-Allow: /en-my/dt/
-Allow: /en-nz/dt/
-Allow: /en-sg/dt/
-Allow: /en-us/dt/
-Allow: /fr-ca/dt/
-Allow: /zh-cn/dt/
-Allow: /ja-jp/dt/
-Allow: /de-de/dt/
-Allow: /fr-fr/dt/
-Allow: /sv-se/dt/
-Allow: /es-es/dt/
-Allow: /de-ch/dt/
-Allow: /fr-ch/dt/
-Allow: /pt-br/dt/
-Allow: /nl-nl/dt/
-Allow: /de-at/dt/
-Allow: /nl-be/dt/
-Allow: /fr-be/dt/
-Allow: /da-dk/dt/
-Allow: /it-it/dt/
-Allow: /no-no/dt/
-Allow: /pl-pl/dt/
-Allow: /zh-hk/dt/
-Allow: /zh-tw/dt/
-Allow: /ko-kr/dt/
-Allow: */lp/dt/
 Disallow: */dt/*.php$
 Disallow: */dt/*/configuration-page.htm
 Disallow: */dt/*/testing/
 Disallow: */dt/*/teammembers/
 Disallow: */dt/*/gobig
-Disallow: */dt/
+
 
 #Blog
-Disallow: */blog/
+
 Disallow: /*/blog*/page/
-Allow: /en-uk/blog/
-Allow: /en-au/blog/
-Allow: /en-ca/blog/
-Allow: /en-hk/blog/
-Allow: /en-in/blog/
-Allow: /en-ie/blog/
-Allow: /en-my/blog/
-Allow: /en-nz/blog/
-Allow: /en-sg/blog/
-Allow: /en-us/blog/
-Allow:/fr-ca/blog/
-Allow:/zh-cn/blog/
-Allow:/ja-jp/blog/
-Allow:/de-de/blog/
-Allow:/fr-fr/blog/
-Allow:/sv-se/blog/
-Allow:/es-es/blog/
-Allow:/de-ch/blog/
-Allow:/fr-ch/blog/
-Allow:/pt-br/blog/
-Allow:/nl-nl/blog/
-Allow:/de-at/blog/
-Allow:/nl-be/blog/
-Allow:/fr-be/blog/
-Allow:/da-dk/blog/
-Allow:/it-it/blog/
-Allow:/no-no/blog/
-Allow:/pl-pl/blog/
-Allow:/zh-hk/blog/
-Allow:/zh-tw/blog/
-Allow:/ko-kr/blog/
 Disallow: */blog/*.php$
 Disallow: */blog/*/configuration-page.htm
 Disallow: */blog/*/testing/
@@ -996,6 +893,7 @@ Disallow: /community/en/users/64c1061fe454291792ef4814
 
 User-agent: Baiduspider
 Disallow: /
+Disallow: /support/community/
 Disallow: /zh-cn/cart
 Disallow: /zh-cn/*/cart
 Disallow: /zh-cn/buy
@@ -1042,6 +940,7 @@ Disallow: /support/kbdoc/*/000287599
 
 User-agent: Sogou web spider
 Disallow: /
+Disallow: /support/community/
 Allow: /zh-cn
 Allow: /cn/
 Allow: /tw/
@@ -1081,6 +980,7 @@ Disallow: /support/kbdoc/*/000287599
 
 User-agent: Sogou inst spider
 Disallow: /
+Disallow: /support/community/
 Allow: /zh-cn
 Allow: /cn/
 Allow: /tw/
@@ -1120,6 +1020,7 @@ Disallow: /support/kbdoc/*/000287599
 
 User-agent: Sogou spider2
 Disallow: /
+Disallow: /support/community/
 Allow: /zh-cn
 Allow: /cn/
 Allow: /tw/
@@ -1159,6 +1060,7 @@ Disallow: /support/kbdoc/*/000287599
 
 User-agent: HaoSouSpider
 Disallow: /
+Disallow: /support/community/
 Allow: /zh-cn
 Allow: /cn/
 Allow: /tw/
@@ -1195,7 +1097,9 @@ Disallow: /zh-cn/corporate/karen-quintos.htm
 Disallow: /zh-cn/shop//sf/xps-2-in-1
 Allow: /community/zh/
 Disallow: /support/kbdoc/*/000287599
+
 User-agent: Bytespider
+Disallow: /support/community/
 Disallow: /community/*=es
 Disallow: /community/*=de
 Disallow: /community/*=pt
@@ -1209,11 +1113,15 @@ Disallow: /community/*-fr
 Disallow: /community/*-ko
 Disallow: /community/*-ja
 Disallow: /support/kbdoc/*/000287599
+
 User-agent: AmazonAdBot
 Disallow: /community/*
+Disallow: /support/community/
 Allow: /community/zh/
+
 User-agent: 360Spider
 Disallow: /
+Disallow: /support/community/
 Allow: /zh-cn
 Allow: /cn/
 Allow: /tw/
@@ -1260,4 +1168,4 @@ Sitemap: https://www.dell.com/index-video-xml-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-downloads-dell-pdfs-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-dt-sitemap.xml.gz
 
-# Last Modified on 2026 Dec 8th, 2:30AM CST
+# Last Modified on 2026 Dec 10th, 2:30AM CST

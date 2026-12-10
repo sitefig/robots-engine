@@ -223,5 +223,4 @@ Sitemap: https://www.microsoft.com/sitemaps/education/sitemapindex.xml
 Sitemap: https://www.microsoft.com/sitemaps/industry/sitemapindex.xml
 Sitemap: https://www.microsoft.com/sitemaps/microsoft-cloud/sitemapindex.xml
 Sitemap: https://www.microsoft.com/sitemaps/sustainability/sitemapindex.xml
-Sitemap: https://www.microsoft.com/en-us/microsoft-365-life-hacks/sitemap.xml
 Sitemap: https://www.microsoft.com/windows/business/sitemap.xml

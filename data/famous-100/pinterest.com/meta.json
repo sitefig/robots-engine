@@ -3,8 +3,8 @@
   "robots_url": "https://pinterest.com/robots.txt",
   "final_url": "https://www.pinterest.com/robots.txt",
   "http_status": 200,
-  "bytes": 36115,
-  "fetched_at": "2026-12-09T16:43:58.000Z",
+  "bytes": 35111,
+  "fetched_at": "2026-12-10T18:10:19.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false

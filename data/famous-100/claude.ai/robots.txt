@@ -52,6 +52,13 @@ Disallow: /api/*
 Disallow: /lti/*
 Disallow: /u/
 
+User-Agent: Googlebot
+User-Agent: Bingbot
+Allow: /api/frame/public/profiles/~explore$
+Allow: /api/desktop/
+Disallow: /api/*
+Disallow: /lti/*
+
 User-Agent: *
 Allow: /api/desktop/
 Disallow: /api/*

@@ -1,5 +1,5 @@
 # Robots.txt file WebMD
-# Updated 10/22/2026 (CONSFE-492)
+# Updated 12/09/2026 (CONSFE-503 - GEO Brand Boost Test)
 
 User-agent: *
 Disallow: */search/search_results/
@@ -25,19 +25,67 @@ Disallow: /static/
 Disallow: /story/
 Disallow: /webmd_static_vue/
 
+# Googlebot ignores User-agent: * when defined explicitly; includes 22 baseline rules + 13 test URLs
+User-agent: Googlebot
+Disallow: */search/search_results/
+Disallow: /500
+Disallow: /aim/
+Disallow: /api/
+Disallow: /bipolar-disorder/video/bipolar-fatherhood
+Disallow: /bipolar-disorder/video/bipolar-toolbox
+Disallow: /breast-cancer/bc-treatment-21/provider-select
+Disallow: /click*
+Disallow: /dna
+Disallow: /drugs/2/search*
+Disallow: /drugs/ReportAbuse.aspx*
+Disallow: /kapi/
+Disallow: /mm/
+Disallow: /my-library
+Disallow: /news/header.php
+Disallow: /pill-identification/search-results*
+Disallow: /search/2/api/
+Disallow: /Share.aspx*
+Disallow: /sponsored/
+Disallow: /static/
+Disallow: /story/
+Disallow: /webmd_static_vue/
+Disallow: /covid/cm/new-preventive-drug-covid-expert-insights
+Disallow: /children/features/new-familial-chylomicronemia-syndrome-treatment-expert-insights-key-facts
+Disallow: /drugs/updates/orzeyful-oveporexton-adults-narcolepsy
+Disallow: /skin-problems-and-treatments/psoriasis/features/cm/icotrokinra-new-treatment-psoriasis
+Disallow: /skin-problems-and-treatments/features/brepocitinib-dermatomyositis-treatment-expert-insights-key-facts
+Disallow: /drugs/updates/lipfendra-enlicitide-daily-pcsk9-inhibitor-pill-to-lower-bad-cholesterol
+Disallow: /lung/copd/copd-ohtuvayre-discussion-guide
+Disallow: /drugs/updates/ultomiris-igan
+Disallow: /digestive-disorders/pbc-iqirvo-discussion-guide
+Disallow: /cancer/lymphoma/cll-jaypirca-discussion-guide
+Disallow: /parkinsons-disease/parkinsons-gocovri-discussion-guide
+Disallow: /brain/features/new-treatment-myasthenia-gravis-nipocalimab-expert
+Disallow: /brain/myasthenia-gravis-imaavy-discussion-guide
+
 User-agent: AdsBot-Google
 Disallow: /mm/
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
 
 User-agent: Doximity
 Disallow: /
 
+# AI Training Bots: Blocked sitewide EXCEPT the 13 Brand Boost test URLs
+User-agent: CCBot
+User-agent: ClaudeBot
 User-agent: GPTBot
+Allow: /covid/cm/new-preventive-drug-covid-expert-insights
+Allow: /children/features/new-familial-chylomicronemia-syndrome-treatment-expert-insights-key-facts
+Allow: /drugs/updates/orzeyful-oveporexton-adults-narcolepsy
+Allow: /skin-problems-and-treatments/psoriasis/features/cm/icotrokinra-new-treatment-psoriasis
+Allow: /skin-problems-and-treatments/features/brepocitinib-dermatomyositis-treatment-expert-insights-key-facts
+Allow: /drugs/updates/lipfendra-enlicitide-daily-pcsk9-inhibitor-pill-to-lower-bad-cholesterol
+Allow: /lung/copd/copd-ohtuvayre-discussion-guide
+Allow: /drugs/updates/ultomiris-igan
+Allow: /digestive-disorders/pbc-iqirvo-discussion-guide
+Allow: /cancer/lymphoma/cll-jaypirca-discussion-guide
+Allow: /parkinsons-disease/parkinsons-gocovri-discussion-guide
+Allow: /brain/features/new-treatment-myasthenia-gravis-nipocalimab-expert
+Allow: /brain/myasthenia-gravis-imaavy-discussion-guide
 Disallow: /
 
 Sitemap: https://www.webmd.com/sitemapxml/sitemap.xml

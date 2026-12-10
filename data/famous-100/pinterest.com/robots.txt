@@ -6,9 +6,7 @@
 #
 # Check out some of our available positions at https://www.pinterestcareers.com/
 
-User-agent: 2checkout
 User-agent: AASA-Bot
-User-agent: AccessibleWebBot
 User-agent: Adagiobot
 User-agent: adbeat_bot
 User-agent: ADmantX
@@ -18,7 +16,6 @@ User-agent: AdsTxtCrawler
 User-agent: Adyen
 User-agent: AhrefsBot
 User-agent: AhrefsSiteAudit
-User-agent: Akismet
 User-agent: Algolia Crawler
 User-agent: AmazonProductDiscovery
 User-agent: Aolbot-News
@@ -41,17 +38,12 @@ User-agent: BingPreview
 User-agent: bitlybot
 User-agent: bl.uk_ldfc_bot
 User-agent: BLP_bbot
-User-agent: bordermanager
 User-agent: botify
 User-agent: BrandVerity
 User-agent: Bravebot
 User-agent: BrightEdge Crawler
-User-agent: BrightEdge-Crawler
-User-agent: BUbiNG
 User-agent: CaliperBot
-User-agent: CapitalOneBot
 User-agent: Catchpoint
-User-agent: cf-qualys-scanner
 User-agent: Chrome-Lighthouse
 User-agent: CJBot
 User-agent: ClarityBot
@@ -74,7 +66,6 @@ User-agent: DotBot
 User-agent: DoubleVerifyBot
 User-agent: Doximity-Pipeline
 User-agent: Dragonbot
-User-agent: Dratabot
 User-agent: DuckAssistBot
 User-agent: DuckDuckBot
 User-agent: DuckDuckGo-Favicons-Bot
@@ -83,41 +74,32 @@ User-agent: eContext
 User-agent: ecurly Webhook
 User-agent: EngageBDR
 User-agent: europarchive.org
-User-agent: evidon
 User-agent: ExaleadCloudview
 User-agent: FacebookBot
 User-agent: facebookcatalog
 User-agent: facebookexternalhit
 User-agent: Facebot
-User-agent: FastDAST
 User-agent: FeedBurner
 User-agent: Feedfetcher-Google
 User-agent: FlipboardProxy
 User-agent: FlippBot
-User-agent: Freshping
 User-agent: GeedoProductSearch
 User-agent: Google Favicon
 User-agent: Google News
 User-agent: Google Page Speed Insights
 User-agent: Google Wireless Transcoder
 User-agent: Google-Apps-Script
-User-agent: Google-Certificates-Bridge
 User-agent: Google-CWS
 User-agent: Google-Display-Ads-Bot
-User-agent: Google-Firebase
 User-agent: Google-HotelAdsVerifier
 User-agent: Google-InspectionTool
 User-agent: Google-NotebookLM
 User-agent: Google-PageRenderer
-User-agent: Google-PhysicalWeb
 User-agent: Google-Pinpoint
 User-agent: Google-Read-Aloud
 User-agent: Google-Safety
 User-agent: Google-Site-Verification
-User-agent: Google-speakr
 User-agent: Google-Structured-Data-Testing
-User-agent: Google-Trust-Services
-User-agent: google_partner_monitoring
 User-agent: GoogleAssociationService
 User-agent: GoogleImageProxy
 User-agent: GoogleMessages
@@ -125,7 +107,6 @@ User-agent: GoogleProducer
 User-agent: GoogleSecurityScanner
 User-agent: grafana/synthetic-monitoring
 User-agent: GroovinaAdsbot
-User-agent: GuestpostsBot
 User-agent: heritrix
 User-agent: Hotjar
 User-agent: HubSpot
@@ -143,7 +124,6 @@ User-agent: J-DLC
 User-agent: James BOT
 User-agent: JobRapido
 User-agent: Jooblebot
-User-agent: Jumio
 User-agent: kakaotalk-scrap
 User-agent: KargoBot-Artemis
 User-agent: Leikibot
@@ -151,15 +131,12 @@ User-agent: LiftoffDroid
 User-agent: line-poker
 User-agent: Linguee Bot
 User-agent: linkchecker.pro
-User-agent: LOCKSS cache
 User-agent: LogicMonitor SiteMonitor
-User-agent: Lyonl
 User-agent: magpie-crawler
 User-agent: Mastodon
 User-agent: MaxPoint Bot
 User-agent: MBCrawler
 User-agent: mediaboardbot
-User-agent: MediaMonitoringBot
 User-agent: Mediatoolkitbot
 User-agent: MeltwaterNews
 User-agent: Metorik
@@ -173,17 +150,12 @@ User-agent: Monsidobot
 User-agent: Moreover
 User-agent: Morningscore Bot
 User-agent: MSNPTC
-User-agent: msrbot
-User-agent: MTRobot
 User-agent: netarkivindsamling
 User-agent: NetpeakCheckerBot
-User-agent: NeumobBot
 User-agent: Neustar
 User-agent: Nielsen
 User-agent: NostoCrawlerBot
-User-agent: NumeratorBot
 User-agent: OdklBot
-User-agent: OKX-dolphin-crawler
 User-agent: OnCrawl
 User-agent: OneTrust
 User-agent: OPBot
@@ -209,15 +181,12 @@ User-agent: Qwantbot
 User-agent: Qwantify
 User-agent: Razorpay
 User-agent: Rigor
-User-agent: RiverglassScanner
 User-agent: RKG Url Verifier
 User-agent: rogerbot-crawler
 User-agent: RuxitSynthetic
-User-agent: scanalert
 User-agent: search.marginalia.nu
 User-agent: SearchAtlas Bot
 User-agent: SeekportBot
-User-agent: SemanticJuice
 User-agent: SemrushBot
 User-agent: SemrushBot-BA
 User-agent: SemrushBot-OCOB
@@ -242,7 +211,6 @@ User-agent: Slack-ImgProxy
 User-agent: Slackbot
 User-agent: Slurp
 User-agent: SmarshBot
-User-agent: SmartBriefBot
 User-agent: Snap URL Preview Service
 User-agent: SnapPreviewBot
 User-agent: Sogou
@@ -263,14 +231,9 @@ User-agent: Teoma
 User-agent: trendictionbot
 User-agent: trovitBot
 User-agent: Tumblr
-User-agent: twibble.io
-User-agent: TwinWaveScanner
 User-agent: um-LN
-User-agent: VaultPress
-User-agent: vercel-screenshot
 User-agent: Viber
 User-agent: VigLink
-User-agent: VocusBot
 User-agent: W3C-checklink
 User-agent: W3C_Validator
 User-agent: Wappalyzer
@@ -289,9 +252,7 @@ User-agent: Yahoo Ad monitoring
 User-agent: Yahoo Link Preview
 User-agent: Yahoo! Slurp
 User-agent: Yahoo-Japan-ASR
-User-agent: YahooCacheSystem
 User-agent: YahooExternalCache
-User-agent: yahoofeedseeker
 User-agent: YahooMailProxy
 User-agent: YaK
 User-agent: Yandex
@@ -996,37 +957,37 @@ Disallow: /
 User-agent: *
 Disallow: /
 
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261206_christmas_season_begins_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_new_year_holiday_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_new_year_s_eve_from_2pm_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261224_christmas_eve_from_2pm_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_vase_low_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/shopping_sitemap_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_vase_high_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261126_thanksgiving_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_v_expansion_sitemap_batch_2_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_expansion_v2_sitemap_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_v_expansion_sitemap_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_western_new_year_s_eve_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_navboost_sample_medium_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261224_christmas_eve_joint_holiday_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_world_cup_terms_sitemap_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261129_first_sunday_of_advent_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_new_year_holiday_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_navboost_sample_low_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/today_article_sitemap_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261224_catholic_protestant_christmas_eve_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_international_new_year_s_eve_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261206_cayman_thanksgiving_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_vase_low_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_world_cup_terms_sitemap_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261224_christmas_eve_from_2pm_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_vase_medium_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261127_day_after_thanksgiving_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261225_christmas_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_v_expansion_sitemap_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_international_new_year_s_eve_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261224_christmas_eve_joint_holiday_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261129_first_advent_sunday_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261206_christmas_season_begins_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261226_national_day_of_thanksgiving_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_new_year_s_eve_from_2pm_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_navboost_sample_high_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_vlm_terms_sitemap_auto_publish_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_v_expansion_sitemap_batch_2_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_navboost_sample_medium_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_expansion_v2_sitemap_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_answers_terms_sitemap_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_gsc_terms_sitemap_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261126_thanksgiving_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261225_christmas_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261231_western_new_year_s_eve_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/qem_selected_klp_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261226_national_day_of_thanksgiving_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_navboost_sample_low_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261129_first_sunday_of_advent_www.pinterest.com.xml
-Sitemap: https://www.pinterest.com/v3_sitemaps/qem_klp_vlm_vase_medium_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_events_sitemap_20261224_catholic_protestant_christmas_eve_www.pinterest.com.xml
+Sitemap: https://www.pinterest.com/v3_sitemaps/ideas_hub_gsc_terms_sitemap_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_third_advent_sunday_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/board_link_sitemap_tier_2_quality_uncrawled_www.pinterest.com.xml
 Sitemap: https://www.pinterest.com/v3_sitemaps/seasonal_thanksgiving_www.pinterest.com.xml

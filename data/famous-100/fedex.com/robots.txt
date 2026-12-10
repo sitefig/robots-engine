@@ -23,3 +23,4 @@ Disallow: /content/fedex-com/global/en_us/*
 Disallow: /content/fedex-com/sites/us/*
 Disallow: /content/fedex-com/sites/*
 Disallow: /content/fedex-com/global/*
+Allow: /*-*/media_*?*

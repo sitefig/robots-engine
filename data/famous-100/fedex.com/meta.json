@@ -3,8 +3,8 @@
   "robots_url": "https://fedex.com/robots.txt",
   "final_url": "https://www.fedex.com/robots.txt",
   "http_status": 200,
-  "bytes": 948,
-  "fetched_at": "2026-11-13T10:59:22.000Z",
+  "bytes": 971,
+  "fetched_at": "2026-12-10T18:10:27.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false

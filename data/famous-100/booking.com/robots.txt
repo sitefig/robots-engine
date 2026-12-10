@@ -73,7 +73,6 @@ Sitemap: https://www.booking.com/sitembk-hotel-10-index.xml
 Sitemap: https://www.booking.com/sitembk-hotel-review-index.xml
 Sitemap: https://www.booking.com/sitembk-landmark-index.xml
 Sitemap: https://www.booking.com/sitembk-newly-opened-index.xml
-Sitemap: https://www.booking.com/sitembk-product-guides-index.xml
 Sitemap: https://www.booking.com/sitembk-region-index.xml
 Sitemap: https://www.booking.com/sitembk-regiongroup-index.xml
 Sitemap: https://www.booking.com/sitembk-themed-city-7days_inn-index.xml

@@ -12,7 +12,7 @@
 #
 # Find your next job: https://www.sap.com/careers
 #
-# Last updated 2026-10-20
+# Last updated 2026-12-10
 
 User-agent: *
 Disallow: /
@@ -128,6 +128,7 @@ Allow: /dmc/exp/*
 User-agent: AdsBot-Google
 User-agent: AdsBot-Google-Mobile
 User-agent: BrightEdge
+User-agent: BrightEdgeOnCrawl
 User-agent: Chrome-Lighthouse
 User-agent: facebookexternalhit
 User-agent: Google-Read-Aloud
