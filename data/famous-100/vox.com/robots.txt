@@ -228,11 +228,6 @@ Disallow: /
 Allow: /sp/
 Allow: /strategist
 
-User-agent: Google-CloudVertexBot
-Disallow: /
-Allow: /sp/
-Allow: /strategist
-
 User-agent: Google-Extended
 Disallow: /
 Allow: /sp/

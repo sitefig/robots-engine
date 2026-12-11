@@ -10,6 +10,7 @@ Allow: /
 # Public AI-agent discovery resources
 Allow: /.well-known/agent-card.json
 Allow: /.well-known/mcp/server-card.json
+Allow: /.well-known/poppy.json
 Allow: /.well-known/agent-skills/index.json
 Allow: /.well-known/ai-catalog.json
 Allow: /.well-known/api-catalog
@@ -140,7 +141,6 @@ Disallow: /maps/not-available.html
 Disallow: /privacy/policy/
 Disallow: /global-search/search*
 Disallow: /mktg/
-Disallow: /mkgtg1/
 
 Allow: /mktg/v1/_next/
 
@@ -209,6 +209,7 @@ Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 Allow: /.well-known/agent-card.json
 Allow: /.well-known/mcp/server-card.json
+Allow: /.well-known/poppy.json
 Allow: /.well-known/agent-skills/index.json
 Allow: /.well-known/ai-catalog.json
 Allow: /.well-known/api-catalog
