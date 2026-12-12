@@ -1,114 +1,114 @@
 # Tracked domains: AI crawler leaderboard
 
-*Updated 2026-12-11. Snapshots are in one directory per domain; git history is the change log.*
+*Updated 2026-12-12. Snapshots are in one directory per domain; git history is the change log.*
 
 | Crawler | Blocked | Restricted | Open |
 | --- | ---: | ---: | ---: |
-| GPTBot | 23 (12%) | 125 | 48 |
-| ClaudeBot | 31 (16%) | 120 | 45 |
-| Google-Extended | 20 (10%) | 131 | 45 |
-| Applebot-Extended | 26 (13%) | 127 | 43 |
-| CCBot | 32 (16%) | 121 | 43 |
-| Bytespider | 33 (17%) | 120 | 43 |
-| meta-externalagent | 24 (12%) | 128 | 44 |
-| Amazonbot | 26 (13%) | 124 | 46 |
-| Diffbot | 28 (14%) | 125 | 43 |
-| cohere-ai | 27 (14%) | 126 | 43 |
-| Omgilibot | 28 (14%) | 125 | 43 |
-| OAI-SearchBot (SearchGPT) | 11 (6%) | 139 | 46 |
-| ChatGPT-User | 14 (7%) | 136 | 46 |
-| Claude-SearchBot | 18 (9%) | 133 | 45 |
-| Claude-User | 19 (10%) | 133 | 44 |
-| PerplexityBot | 20 (10%) | 130 | 46 |
-| Perplexity-User | 19 (10%) | 132 | 45 |
-| DuckAssistBot | 19 (10%) | 133 | 44 |
-| YouBot | 23 (12%) | 129 | 44 |
-| Claude-Web | 22 (11%) | 130 | 44 |
-| Facebookbot | 22 (11%) | 131 | 43 |
-| GoogleOther | 16 (8%) | 137 | 43 |
-| ImageSiftBot | 19 (10%) | 133 | 44 |
-| meta-externalfetcher | 18 (9%) | 134 | 44 |
-| TimpiBot | 22 (11%) | 130 | 44 |
-| AI2Bot | 18 (9%) | 134 | 44 |
-| VelenPublicWebCrawler | 14 (7%) | 138 | 44 |
-| Webzio-Extended | 18 (9%) | 134 | 44 |
-| ICC-Crawler | 16 (8%) | 137 | 43 |
-| img2dataset | 16 (8%) | 136 | 44 |
-| AI2Bot-Dolma | 19 (10%) | 133 | 44 |
-| FriendlyCrawler | 16 (8%) | 136 | 44 |
-| Kangaroo Bot | 15 (8%) | 137 | 44 |
-| iAskSpider | 16 (8%) | 136 | 44 |
-| Sidetrade Indexer Bot | 14 (7%) | 138 | 44 |
-| MistralAI-User | 18 (9%) | 135 | 43 |
-| Google-CloudVertexBot | 19 (10%) | 133 | 44 |
-| PanguBot | 19 (10%) | 133 | 44 |
-| Cohere-Training-Data-Crawler | 17 (9%) | 135 | 44 |
-| TikTokSpider | 11 (6%) | 139 | 46 |
-| PhindBot | 13 (7%) | 139 | 44 |
-| Brightbot | 18 (9%) | 134 | 44 |
-| Novellum | 10 (5%) | 142 | 44 |
-| Gemini-Deep-Research | 14 (7%) | 138 | 44 |
-| GoogleOther-Image | 16 (8%) | 137 | 43 |
-| GoogleOther-Video | 16 (8%) | 137 | 43 |
-| amzn-SearchBot | 15 (8%) | 136 | 45 |
-| AddSearchBot | 13 (7%) | 139 | 44 |
-| AI2Bot-DeepResearchEval | 13 (7%) | 139 | 44 |
-| aiHitBot | 13 (7%) | 139 | 44 |
-| AIWebIndex | 11 (6%) | 141 | 44 |
-| amazon-kendra | 11 (6%) | 141 | 44 |
-| amazon-QBusiness | 12 (6%) | 140 | 44 |
-| Amzn-User | 14 (7%) | 138 | 44 |
-| Andibot | 13 (7%) | 139 | 44 |
-| Anomura | 13 (7%) | 139 | 44 |
-| atlassian-bot | 14 (7%) | 139 | 43 |
-| AzureAI-SearchBot | 11 (6%) | 141 | 44 |
-| Bravebot | 13 (7%) | 139 | 44 |
-| Channel3Bot | 13 (7%) | 139 | 44 |
-| ChatGLM-Spider | 13 (7%) | 139 | 44 |
-| Cloudflare-AutoRAG | 13 (7%) | 139 | 44 |
-| Cotoyogi | 15 (8%) | 138 | 43 |
-| DeepSeekBot | 14 (7%) | 138 | 44 |
-| Diffbot-User | 15 (8%) | 137 | 44 |
-| DoubaoBot | 11 (6%) | 141 | 44 |
-| ERNIEBot | 11 (6%) | 141 | 44 |
-| ExaSearchBot | 14 (7%) | 138 | 44 |
-| Factset_spyderbot | 14 (7%) | 138 | 44 |
-| GeistHaus-PageFetcher | 11 (6%) | 141 | 44 |
-| GoogleAgent-URLContext | 11 (6%) | 141 | 44 |
-| HenkBot | 11 (6%) | 141 | 44 |
-| ISSCyberRiskCrawler | 14 (7%) | 138 | 44 |
-| kagi-fetcher | 11 (6%) | 141 | 44 |
-| KeenableBot | 11 (6%) | 141 | 44 |
-| Kimi-SearchBot | 11 (6%) | 141 | 44 |
-| Kimi-User | 12 (6%) | 141 | 43 |
-| KimiBot | 12 (6%) | 141 | 43 |
-| KlaviyoAIBot | 13 (7%) | 139 | 44 |
-| laion-huggingface-processor | 13 (7%) | 139 | 44 |
-| LAIONDownloader | 10 (5%) | 142 | 44 |
-| LinerBot | 13 (7%) | 139 | 44 |
-| Linguee Bot | 10 (5%) | 142 | 44 |
-| LinkupBot | 14 (7%) | 138 | 44 |
-| meta-webindexer | 16 (8%) | 136 | 44 |
-| MistralAI-Index | 11 (6%) | 141 | 44 |
-| MistralAI-Training | 13 (7%) | 140 | 43 |
-| NotebookLM | 14 (7%) | 139 | 43 |
-| Panscient | 12 (6%) | 140 | 44 |
-| Poggio-Citations | 13 (7%) | 139 | 44 |
-| Poseidon Research Crawler | 13 (7%) | 139 | 44 |
-| QualifiedBot | 13 (7%) | 140 | 43 |
-| Querit-SearchBot | 11 (6%) | 141 | 44 |
-| QueritBot | 11 (6%) | 141 | 44 |
-| QwenBot | 11 (6%) | 141 | 44 |
-| SBIntuitionsBot | 14 (7%) | 138 | 44 |
-| Shap-User | 13 (7%) | 139 | 44 |
-| ShapBot | 17 (9%) | 135 | 44 |
-| TavilyBot | 15 (8%) | 137 | 44 |
-| TerraCotta | 13 (7%) | 139 | 44 |
-| TongyiBot | 11 (6%) | 141 | 44 |
-| UseAI | 11 (6%) | 141 | 44 |
-| YandexAdditional | 15 (8%) | 137 | 44 |
-| YiyanBot | 11 (6%) | 141 | 44 |
-| ZanistaBot | 13 (7%) | 139 | 44 |
+| GPTBot | 22 (11%) | 125 | 49 |
+| ClaudeBot | 30 (15%) | 120 | 46 |
+| Google-Extended | 19 (10%) | 131 | 46 |
+| Applebot-Extended | 25 (13%) | 127 | 44 |
+| CCBot | 31 (16%) | 121 | 44 |
+| Bytespider | 32 (16%) | 120 | 44 |
+| meta-externalagent | 23 (12%) | 128 | 45 |
+| Amazonbot | 26 (13%) | 123 | 47 |
+| Diffbot | 28 (14%) | 124 | 44 |
+| cohere-ai | 27 (14%) | 125 | 44 |
+| Omgilibot | 28 (14%) | 124 | 44 |
+| OAI-SearchBot (SearchGPT) | 10 (5%) | 139 | 47 |
+| ChatGPT-User | 13 (7%) | 136 | 47 |
+| Claude-SearchBot | 17 (9%) | 133 | 46 |
+| Claude-User | 18 (9%) | 133 | 45 |
+| PerplexityBot | 19 (10%) | 130 | 47 |
+| Perplexity-User | 18 (9%) | 132 | 46 |
+| DuckAssistBot | 18 (9%) | 133 | 45 |
+| YouBot | 23 (12%) | 128 | 45 |
+| Claude-Web | 22 (11%) | 129 | 45 |
+| Facebookbot | 22 (11%) | 130 | 44 |
+| GoogleOther | 16 (8%) | 136 | 44 |
+| ImageSiftBot | 19 (10%) | 132 | 45 |
+| meta-externalfetcher | 18 (9%) | 133 | 45 |
+| TimpiBot | 22 (11%) | 129 | 45 |
+| AI2Bot | 17 (9%) | 134 | 45 |
+| VelenPublicWebCrawler | 14 (7%) | 137 | 45 |
+| Webzio-Extended | 18 (9%) | 133 | 45 |
+| ICC-Crawler | 16 (8%) | 136 | 44 |
+| img2dataset | 16 (8%) | 135 | 45 |
+| AI2Bot-Dolma | 18 (9%) | 133 | 45 |
+| FriendlyCrawler | 16 (8%) | 135 | 45 |
+| Kangaroo Bot | 15 (8%) | 136 | 45 |
+| iAskSpider | 16 (8%) | 135 | 45 |
+| Sidetrade Indexer Bot | 14 (7%) | 137 | 45 |
+| MistralAI-User | 17 (9%) | 135 | 44 |
+| Google-CloudVertexBot | 19 (10%) | 132 | 45 |
+| PanguBot | 19 (10%) | 132 | 45 |
+| Cohere-Training-Data-Crawler | 17 (9%) | 134 | 45 |
+| TikTokSpider | 11 (6%) | 138 | 47 |
+| PhindBot | 13 (7%) | 138 | 45 |
+| Brightbot | 18 (9%) | 133 | 45 |
+| Novellum | 10 (5%) | 141 | 45 |
+| Gemini-Deep-Research | 13 (7%) | 138 | 45 |
+| GoogleOther-Image | 16 (8%) | 136 | 44 |
+| GoogleOther-Video | 16 (8%) | 136 | 44 |
+| amzn-SearchBot | 15 (8%) | 135 | 46 |
+| AddSearchBot | 13 (7%) | 138 | 45 |
+| AI2Bot-DeepResearchEval | 13 (7%) | 138 | 45 |
+| aiHitBot | 13 (7%) | 138 | 45 |
+| AIWebIndex | 11 (6%) | 140 | 45 |
+| amazon-kendra | 11 (6%) | 140 | 45 |
+| amazon-QBusiness | 12 (6%) | 139 | 45 |
+| Amzn-User | 14 (7%) | 137 | 45 |
+| Andibot | 13 (7%) | 138 | 45 |
+| Anomura | 13 (7%) | 138 | 45 |
+| atlassian-bot | 14 (7%) | 138 | 44 |
+| AzureAI-SearchBot | 11 (6%) | 140 | 45 |
+| Bravebot | 13 (7%) | 138 | 45 |
+| Channel3Bot | 13 (7%) | 138 | 45 |
+| ChatGLM-Spider | 13 (7%) | 138 | 45 |
+| Cloudflare-AutoRAG | 13 (7%) | 138 | 45 |
+| Cotoyogi | 15 (8%) | 137 | 44 |
+| DeepSeekBot | 14 (7%) | 137 | 45 |
+| Diffbot-User | 15 (8%) | 136 | 45 |
+| DoubaoBot | 11 (6%) | 140 | 45 |
+| ERNIEBot | 11 (6%) | 140 | 45 |
+| ExaSearchBot | 14 (7%) | 137 | 45 |
+| Factset_spyderbot | 14 (7%) | 137 | 45 |
+| GeistHaus-PageFetcher | 11 (6%) | 140 | 45 |
+| GoogleAgent-URLContext | 11 (6%) | 140 | 45 |
+| HenkBot | 11 (6%) | 140 | 45 |
+| ISSCyberRiskCrawler | 14 (7%) | 137 | 45 |
+| kagi-fetcher | 11 (6%) | 140 | 45 |
+| KeenableBot | 11 (6%) | 140 | 45 |
+| Kimi-SearchBot | 11 (6%) | 140 | 45 |
+| Kimi-User | 12 (6%) | 140 | 44 |
+| KimiBot | 12 (6%) | 140 | 44 |
+| KlaviyoAIBot | 13 (7%) | 138 | 45 |
+| laion-huggingface-processor | 13 (7%) | 138 | 45 |
+| LAIONDownloader | 10 (5%) | 141 | 45 |
+| LinerBot | 13 (7%) | 138 | 45 |
+| Linguee Bot | 10 (5%) | 141 | 45 |
+| LinkupBot | 14 (7%) | 137 | 45 |
+| meta-webindexer | 16 (8%) | 135 | 45 |
+| MistralAI-Index | 11 (6%) | 140 | 45 |
+| MistralAI-Training | 13 (7%) | 139 | 44 |
+| NotebookLM | 13 (7%) | 139 | 44 |
+| Panscient | 12 (6%) | 139 | 45 |
+| Poggio-Citations | 13 (7%) | 138 | 45 |
+| Poseidon Research Crawler | 13 (7%) | 138 | 45 |
+| QualifiedBot | 13 (7%) | 139 | 44 |
+| Querit-SearchBot | 11 (6%) | 140 | 45 |
+| QueritBot | 11 (6%) | 140 | 45 |
+| QwenBot | 11 (6%) | 140 | 45 |
+| SBIntuitionsBot | 14 (7%) | 137 | 45 |
+| Shap-User | 13 (7%) | 138 | 45 |
+| ShapBot | 17 (9%) | 134 | 45 |
+| TavilyBot | 15 (8%) | 136 | 45 |
+| TerraCotta | 13 (7%) | 138 | 45 |
+| TongyiBot | 11 (6%) | 140 | 45 |
+| UseAI | 11 (6%) | 140 | 45 |
+| YandexAdditional | 15 (8%) | 136 | 45 |
+| YiyanBot | 11 (6%) | 140 | 45 |
+| ZanistaBot | 13 (7%) | 138 | 45 |
 
 | Domain | Category | GPTBot | ClaudeBot | Google-Extended | Applebot-Extended | CCBot | Bytespider | meta-externalagent | Amazonbot | Diffbot | cohere-ai | Omgilibot | OAI-SearchBot (SearchGPT) | ChatGPT-User | Claude-SearchBot | Claude-User | PerplexityBot | Perplexity-User | DuckAssistBot | YouBot | Claude-Web | Facebookbot | GoogleOther | ImageSiftBot | meta-externalfetcher | TimpiBot | AI2Bot | VelenPublicWebCrawler | Webzio-Extended | ICC-Crawler | img2dataset | AI2Bot-Dolma | FriendlyCrawler | Kangaroo Bot | iAskSpider | Sidetrade Indexer Bot | MistralAI-User | Google-CloudVertexBot | PanguBot | Cohere-Training-Data-Crawler | TikTokSpider | PhindBot | Brightbot | Novellum | Gemini-Deep-Research | GoogleOther-Image | GoogleOther-Video | amzn-SearchBot | AddSearchBot | AI2Bot-DeepResearchEval | aiHitBot | AIWebIndex | amazon-kendra | amazon-QBusiness | Amzn-User | Andibot | Anomura | atlassian-bot | AzureAI-SearchBot | Bravebot | Channel3Bot | ChatGLM-Spider | Cloudflare-AutoRAG | Cotoyogi | DeepSeekBot | Diffbot-User | DoubaoBot | ERNIEBot | ExaSearchBot | Factset_spyderbot | GeistHaus-PageFetcher | GoogleAgent-URLContext | HenkBot | ISSCyberRiskCrawler | kagi-fetcher | KeenableBot | Kimi-SearchBot | Kimi-User | KimiBot | KlaviyoAIBot | laion-huggingface-processor | LAIONDownloader | LinerBot | Linguee Bot | LinkupBot | meta-webindexer | MistralAI-Index | MistralAI-Training | NotebookLM | Panscient | Poggio-Citations | Poseidon Research Crawler | QualifiedBot | Querit-SearchBot | QueritBot | QwenBot | SBIntuitionsBot | Shap-User | ShapBot | TavilyBot | TerraCotta | TongyiBot | UseAI | YandexAdditional | YiyanBot | ZanistaBot | Issues | Sensitive paths |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: |
@@ -145,7 +145,7 @@
 | [Stack Overflow (stackoverflow.com)](./stackoverflow.com/robots.txt) (HTTP 418) | social | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
 | [Pinterest (pinterest.com)](./pinterest.com/robots.txt) | social | Blocked | Blocked | Blocked | Restricted | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Restricted | Blocked | Blocked | Restricted | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Restricted | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Restricted | Blocked | Blocked | Blocked | Blocked | Restricted | Blocked | Blocked | Blocked | Restricted | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | 4 | 15 |
 | [Tumblr (tumblr.com)](./tumblr.com/robots.txt) | social | Restricted | Blocked | Blocked | Blocked | Blocked | Restricted | Blocked | Blocked | Restricted | Restricted | Blocked | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Blocked | Restricted | Blocked | Restricted | Blocked | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 0 |
-| [TikTok (tiktok.com)](./tiktok.com/robots.txt) | social | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Restricted | Restricted | Restricted | Restricted | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Blocked | Restricted | Restricted | Restricted | Restricted | Blocked | Restricted | Restricted | Restricted | Restricted | Blocked | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Blocked | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Blocked | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 0 |
+| [TikTok (tiktok.com)](./tiktok.com/robots.txt) (HTTP 503) | social | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
 | [Instagram (instagram.com)](./instagram.com/robots.txt) | social | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | 1 | 21 |
 | [Facebook (facebook.com)](./facebook.com/robots.txt) | social | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Blocked | Blocked | Blocked | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Restricted | Restricted | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | 1 | 0 |
 | [Threads (threads.net)](./threads.net/robots.txt) | social | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | Blocked | 18 | 22 |
