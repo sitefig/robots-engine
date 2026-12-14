@@ -31,6 +31,10 @@ Sitemap: https://www.otto.de/category-sitemap/sitemap_index.xml.gz
 Sitemap: https://www.otto.de/products-sitemap/sitemap_einrichten-wohnen_index.xml
 Sitemap: https://www.otto.de/products-sitemap/sitemap_fashion-lifestyle_index.xml
 Sitemap: https://www.otto.de/products-sitemap/sitemap_garten-heimwerken_index.xml
+Sitemap: https://www.otto.de/products-sitemap/sitemap_garten-heimwerken_index_2.xml
+Sitemap: https://www.otto.de/products-sitemap/sitemap_garten-heimwerken_index_3.xml
+Sitemap: https://www.otto.de/products-sitemap/sitemap_garten-heimwerken_index_4.xml
+Sitemap: https://www.otto.de/products-sitemap/sitemap_garten-heimwerken_index_5.xml
 Sitemap: https://www.otto.de/products-sitemap/sitemap_gesundheit_index.xml
 Sitemap: https://www.otto.de/products-sitemap/sitemap_lebensmittel-drogerie_index.xml
 Sitemap: https://www.otto.de/products-sitemap/sitemap_mobilitaet-kfz_index.xml

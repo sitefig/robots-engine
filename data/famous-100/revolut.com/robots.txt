@@ -15,12 +15,18 @@ Disallow: /*/query:
 Disallow: /*?
 Allow: /*?amount=
 Allow: /*?amount-to=
-
-# Facebook link previews
+ 
+# Link previews
 User-agent: facebookexternalhit
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: Slackbot-LinkExpanding
+User-agent: Discordbot
+User-agent: TelegramBot
+User-agent: WhatsApp
 Allow: /
 Disallow: /api/
 Disallow: /*/api/
 Disallow: /*email-verification
-
+ 
 Sitemap: https://www.revolut.com/sitemap-index.xml
