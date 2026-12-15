@@ -550,6 +550,7 @@ Disallow: /squeak
 Disallow: /log_rt_blocks_order
 Disallow: /fl/exposed
 Disallow: /pr_ue
+Disallow: /pr_tm
 Disallow: /pxgo?*
 Disallow: /affiliatewidget
 Disallow: /prelanding_product
@@ -578,6 +579,7 @@ Disallow: /squeak
 Disallow: /log_rt_blocks_order
 Disallow: /fl/exposed
 Disallow: /pr_ue
+Disallow: /pr_tm
 Disallow: /pxgo?*
 Disallow: /affiliatewidget
 Disallow: /prelanding_product
@@ -667,6 +669,7 @@ Disallow: /articles/category/
 Disallow: /cndlp/
 Disallow: /fl/exposed
 Disallow: /pr_ue
+Disallow: /pr_tm
 Disallow: /affiliatewidget
 Disallow: /purge_cookies
 Disallow: /searchbox.html

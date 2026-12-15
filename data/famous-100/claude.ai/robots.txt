@@ -30,6 +30,7 @@ User-Agent: adidxbot
 Allow: /api/desktop/
 Disallow: /api/*
 Disallow: /lti/*
+Disallow: /export-archive/
 Disallow: /*?artifact=
 Disallow: /*?*&artifact=
 Disallow: /*?frame=
@@ -50,6 +51,7 @@ User-Agent: CCBot
 Allow: /api/desktop/
 Disallow: /api/*
 Disallow: /lti/*
+Disallow: /export-archive/
 Disallow: /u/
 
 User-Agent: Googlebot
@@ -58,10 +60,12 @@ Allow: /api/frame/public/profiles/~explore$
 Allow: /api/desktop/
 Disallow: /api/*
 Disallow: /lti/*
+Disallow: /export-archive/
 
 User-Agent: *
 Allow: /api/desktop/
 Disallow: /api/*
 Disallow: /lti/*
+Disallow: /export-archive/
 
 Sitemap: https://claude.ai/sitemap.xml

@@ -17,6 +17,8 @@ Allow: /.well-known/api-catalog
 Allow: /ai-instructions/shopping-assistant.md
 Allow: /ai-instructions/build-a-plan.md
 Allow: /ai-instructions/build-a-plan.html
+Allow: /ai-instructions/AIA_Product.md
+Allow: /ai-instructions/Fiber_Product.md
 Allow: /ai.txt
 Allow: /llms.txt
 Allow: /llms-full.txt
@@ -216,6 +218,8 @@ Allow: /.well-known/api-catalog
 Allow: /ai-instructions/shopping-assistant.md
 Allow: /ai-instructions/build-a-plan.md
 Allow: /ai-instructions/build-a-plan.html
+Allow: /ai-instructions/AIA_Product.md
+Allow: /ai-instructions/Fiber_Product.md
 Allow: /ai.txt
 Allow: /llms.txt
 Allow: /llms-full.txt
