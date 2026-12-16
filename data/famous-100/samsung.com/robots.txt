@@ -62,6 +62,8 @@ Allow: /co/multistore/co_epp_outlet/
 Allow: /co/multistore/co_epp_secret/
 Allow: /co/multistore/gobierno_co/
 Allow: /co/multistore/pymes_co/
+Allow: /my/multistore/my_smartplan/offers_epp/smartplan/
+Allow: /il/multistore/il_eilat_bopis/
 Allow: /pe/multistore/membersshop/
 Allow: /cl/multistore/members/
 Allow: /ca/multistore/offers/back-to-school/

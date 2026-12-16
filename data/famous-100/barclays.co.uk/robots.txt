@@ -9,5 +9,6 @@ Disallow: /mortgages/applications-logout/
 Disallow: /content/dam/documents/wealth-management/site-hygiene/banking-terms/archive/
 Disallow: /content/dam/documents/wealth-management/site-hygiene/terms-and-conditions/
 Disallow: /content/dam/documents/smart-investor/archived-terms/
+Disallow: /content/campaigns/
 
 Sitemap: https://www.barclays.co.uk/sitemap2.xml
