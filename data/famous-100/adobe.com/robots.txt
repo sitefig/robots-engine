@@ -210,7 +210,6 @@ User-agent: SearchmetricsBot
 Disallow: /
 
 # XML sitemaps
-Sitemap: https://www.adobe.com/cc-product.index.xml
 Sitemap: https://www.adobe.com/creativecloud/sitemap-index.xml
 Sitemap: https://www.adobe.com/acrobat/sitemap-index.xml
 Sitemap: https://www.adobe.com/home-sitemap.xml

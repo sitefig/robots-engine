@@ -3,8 +3,8 @@
   "robots_url": "https://microsoft.com/robots.txt",
   "final_url": "https://www.microsoft.com/robots.txt",
   "http_status": 200,
-  "bytes": 6057,
-  "fetched_at": "2026-12-11T19:33:27.000Z",
+  "bytes": 6351,
+  "fetched_at": "2026-12-17T09:50:22.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false

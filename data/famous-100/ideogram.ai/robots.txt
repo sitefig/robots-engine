@@ -35,10 +35,16 @@ Allow: /g/
 # such as GoogleOther and Storebot-Google, read this group. Do not copy these
 # lines into the Googlebot group.
 # AI search crawlers are named so they match this group explicitly.
+# Content-Signal (contentsignals.org) states how this content may be used:
+# search=yes lets search engines index it and ai-input=yes lets AI assistants
+# use it to answer questions. It states no preference on ai-train. It covers
+# the whole group, app surfaces included. Crawlers that do not know the line
+# ignore it.
 User-agent: OAI-SearchBot
 User-agent: Claude-SearchBot
 User-agent: PerplexityBot
 User-agent: *
+Content-Signal: search=yes, ai-input=yes
 Allow: /
 Disallow: /api/
 Disallow: /g/

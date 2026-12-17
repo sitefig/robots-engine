@@ -1,14 +1,14 @@
-# Robots.txt file for www.microsoft.com v2.12
+# Robots.txt file for www.microsoft.com v2.12.1
 
-User-agent: *
+User-agent: * 
 
-# Site search
+# Site search 
 Disallow: /*/site-search
 Disallow: /*/search/
 Disallow: /*/Search/
 Disallow: /news/search
 
-# Store / Xbox
+# Store / Xbox 
 Disallow: /store/XboxComMsCom3PAdsOptOutCookieSync.html
 Disallow: /store/XboxComMsComCartMuidSync.html
 Disallow: /*/store/locations/store-locations-sitemap.xml
@@ -19,7 +19,7 @@ Disallow: /*/store/cart
 Disallow: /store/buy/cartcount
 Disallow: */qa-folder
 
-# Store catalog facets
+# Store catalog facets 
 Disallow: /*/store/best-rated/*?*&*&*
 Disallow: /*/store/best-selling/*?*&*&*
 Disallow: /*/store/coming-soon/*?*&*&*
@@ -43,7 +43,7 @@ Disallow: /*p/onerf/signin
 Allow: /*/store/*/search/
 Allow: /*/store/*/layout/
 
-# Tracking parameters
+# Tracking parameters 
 Disallow: *rep=hc
 Disallow: *fe=true
 Disallow: *?intc=
@@ -91,7 +91,7 @@ Disallow: /en/microsoft-viva
 Disallow: /es/microsoft-viva
 Disallow: /fr/microsoft-viva
 
-# WordPress (any installpath, e.g. /en-us/security/blog/, /en-us/research/)
+# WordPress (any install path, e.g. /en-us/security/blog/, /en-us/research/) 
 Allow: /*wp-admin/admin-ajax.php
 Allow: /*wp-content/uploads/
 Disallow: /*wp-admin/post.php
@@ -102,7 +102,7 @@ Disallow: /*noItems=
 Disallow: /?s=*
 Disallow: /?sort-by=*
 Disallow: /*?*ep_*
-# Embeds (WordPress oEmbed blocked, video player embed redirects open)
+# Embeds (WordPress oEmbed blocked, video player embed redirects open) 
 Allow: /*/videoplayer/embed/
 Disallow: /*/embed/
 # HAX Toolkit library filters
@@ -110,45 +110,46 @@ Disallow: /*/haxtoolkit/library/
 # Infrastructure
 Disallow: /cgi-bin/
 
-https://www.microsoft.com/store/sitemap-index.xml
-https://www.microsoft.com/en-us/surface/surface.index.xml
-https://www.microsoft.com/en-us/windows/windows-index.xml
-https://www.microsoft.com/windows/business/sitemap.xml
-https://www.microsoft.com/sitemaps/isv/sitemapindex.xml
-https://www.microsoft.com/sitemaps/industry/sitemapindex.xml
-https://www.microsoft.com/sitemaps/microsoft-cloud/sitemapindex.xml
-https://www.microsoft.com/en-us/microsoft-365-life-hacks/sitemap.xml
+# Sitemaps
+Sitemap: https://www.microsoft.com/store/sitemap-index.xml 
+Sitemap: https://www.microsoft.com/en-us/surface/surface.index.xml 
+Sitemap: https://www.microsoft.com/en-us/windows/windows-index.xml 
+Sitemap: https://www.microsoft.com/windows/business/sitemap.xml 
+Sitemap: https://www.microsoft.com/sitemaps/isv/sitemapindex.xml 
+Sitemap: https://www.microsoft.com/sitemaps/industry/sitemapindex.xml 
+Sitemap: https://www.microsoft.com/sitemaps/microsoft-cloud/sitemapindex.xml 
+Sitemap: https://www.microsoft.com/en-us/microsoft-365-life-hacks/sitemap.xml 
 
-# Consumer sitemaps
-https://www.microsoft.com/sitemap/software-development-companies/sitemap_index.xml
-https://www.microsoft.com/sitemap/marketplace/sitemap_index.xml
-https://www.microsoft.com/sitemap/sovereignty/sitemap_index.xml
-https://www.microsoft.com/sitemap/startups/sitemap_index.xml
-https://www.microsoft.com/sitemap/events/sitemap_index.xml
-https://www.microsoft.com/sitemap/microsoft-agent-365/sitemap_index.xml
-https://www.microsoft.com/sitemap/dynamics-365/sitemap_index.xml
-https://www.microsoft.com/sitemap/microsoft-365/sitemap_index.xml
-https://www.microsoft.com/sitemap/ai/sitemap_index.xml
-https://www.microsoft.com/sitemap/microsoft-fabric/sitemap_index.xml
-https://www.microsoft.com/sitemap/microsoft-teams/sitemap_index.xml
-https://www.microsoft.com/sitemap/power-platform/sitemap_index.xml
-https://www.microsoft.com/sitemap/microsoft-viva/sitemap_index.xml
-https://www.microsoft.com/sitemap/security/sitemap_index.xml
-https://www.microsoft.com/sitemap/trust-center/sitemap_index.xml
-https://www.microsoft.com/sitemap/windows-365/sitemap_index.xml
-https://www.microsoft.com/sitemap/customers/sitemap_index.xml
-https://www.microsoft.com/sitemap/education/sitemap_index.xml
-https://www.microsoft.com/sitemap/sustainability/sitemap_index.xml
-https://www.microsoft.com/sitemap/copilot/sitemap_index.xml
+# Consumer sitemaps 
+Sitemap: https://www.microsoft.com/sitemap/software-development-companies/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/marketplace/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/sovereignty/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/startups/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/events/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/microsoft-agent-365/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/dynamics-365/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/microsoft-365/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/ai/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/microsoft-fabric/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/microsoft-teams/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/power-platform/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/microsoft-viva/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/security/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/trust-center/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/windows-365/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/customers/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/education/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/sustainability/sitemap_index.xml
+Sitemap: https://www.microsoft.com/sitemap/copilot/sitemap_index.xml
 
-# Blog sitemaps
-Sitemap: https://www.microsoft.com/en-us/dynamics-365/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/copilot/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/microsoft-fabric/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/sql-server/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/education/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/startups/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/power-platform/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/security/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/windows-server/blog/sitemap_index.xml
-Sitemap: https://www.microsoft.com/en-us/microsoft-cloud/blog/sitemap_index.xml
+# Blog sitemaps 
+Sitemap: https://www.microsoft.com/en-us/dynamics-365/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/copilot/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/microsoft-fabric/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/sql-server/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/education/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/startups/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/power-platform/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/security/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/windows-server/blog/sitemap_index.xml 
+Sitemap: https://www.microsoft.com/en-us/microsoft-cloud/blog/sitemap_index.xml 

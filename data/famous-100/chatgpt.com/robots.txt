@@ -79,6 +79,7 @@ Allow: /search$
 Allow: /backend-anon/
 Allow: /public-api/
 Allow: /sitemap.xml
+Allow: /images-sitemap.xml
 Allow: /marketing-sitemap.xml
 Allow: /writing-tools-sitemap.xml
 Allow: /100chats
@@ -244,5 +245,6 @@ Disallow: /backend-anon/conversation$
 Disallow: /account-link/*
 
 Sitemap: https://chatgpt.com/sitemap.xml
+Sitemap: https://chatgpt.com/images-sitemap.xml
 Sitemap: https://chatgpt.com/marketing-sitemap.xml
 Sitemap: https://chatgpt.com/writing-tools-sitemap.xml
