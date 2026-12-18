@@ -33,6 +33,9 @@ Disallow: *pr_rd_page=*
 Disallow: *bvstate=
 
 #Support
+Disallow: /community/it/
+Disallow: /community/es/
+Disallow: /community/fr/
 Disallow: /support/community/en/
 Disallow: /support/community/es/
 Disallow: /support/community/fr/
@@ -1168,4 +1171,4 @@ Sitemap: https://www.dell.com/index-video-xml-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-downloads-dell-pdfs-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-dt-sitemap.xml.gz
 
-# Last Modified on 2026 Dec 10th, 2:30AM CST
+# Last Modified on 2026 Dec 17th, 4:26AM CST

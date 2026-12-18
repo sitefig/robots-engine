@@ -359,6 +359,7 @@ User-Agent: OAI-SearchBot
 Allow: /spk/
 Allow: /article$
 Allow: /article/
+Allow: /p/
 Disallow: /
 
 User-Agent: ChatGPT-User
@@ -369,6 +370,7 @@ User-Agent: Claude-SearchBot
 User-Agent: PerplexityBot
 Allow: /article$
 Allow: /article/
+Allow: /p/
 Disallow: /
 
 User-Agent: GPTBot
