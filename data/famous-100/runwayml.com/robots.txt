@@ -1,3 +1,64 @@
+# Public marketing site crawl policy for search engines and AI assistants.
+# We explicitly welcome search indexing, live user-initiated retrieval, and
+# model-knowledge crawlers across public pages and machine-readable files
+# (/llms.txt, /llms-full.txt, /pricing.md, /models.md, /mcp.md, /retrieval.json).
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: OAI-AdsBot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/gated-resource/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/gated-resource/
+
 User-agent: *
 Allow: /
 
