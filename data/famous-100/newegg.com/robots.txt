@@ -51,45 +51,12 @@ Disallow: /
 
 User-agent: *
 Disallow: /m/ajax/getMiniCartApi
-Disallow: /m/ajax/addItemApi
 Disallow: /m/product/Overview/Landingpage
 # disallows API call 8/2/2022
 Disallow: /m/ajax/updateStorageApi
-Disallow: /m/home/ajax/updateStorageApi
-Disallow: /m/search/ajax/updateStorageApi
-Disallow: /m/product/ajax/updateStorageApi
-Disallow: /m/mktplace/ajax/updateStorageApi
-Disallow: /m/diy/ajax/updateStorageApi
-Disallow: /m/account/ajax/updateStorageApi
-Disallow: /m/shoppingflow/ajax/updateStorageApi
-Disallow: /m/wishlist/ajax/updateStorageApi
-Disallow: /m/order/ajax/updateStorageApi
-Disallow: /m/notification/ajax/updateStorageApi
 Disallow: /m/ajax/getStorageApi
-Disallow: /m/home/ajax/getStorageApi
-Disallow: /m/search/ajax/getStorageApi
-Disallow: /m/product/ajax/getStorageApi
-Disallow: /m/mktplace/ajax/getStorageApi
-Disallow: /m/store/ajax/getStorageApi
-Disallow: /m/account/ajax/getStorageApi
-Disallow: /m/shoppingflow/ajax/getStorageApi
-Disallow: /m/wishlist/ajax/getStorageApi
-Disallow: /m/notification/ajax/getStorageApi
 Disallow: /m/ajax/deleteStorageApi
-Disallow: /m/home/ajax/deleteStorageApi
-Disallow: /m/search/ajax/deleteStorageApi
-Disallow: /m/product/ajax/deleteStorageApi
-Disallow: /m/shoppingflow/ajax/deleteStorageApi
-Disallow: /m/wishlist/ajax/deleteStorageApi
 Disallow: /m/ajax/getUnreadList
-Disallow: /m/home/ajax/getUnreadList
-Disallow: /m/mktplace/ajax/getUnreadList
-Disallow: /m/product/ajax/getUnreadList
-Disallow: /m/promotion/ajax/getUnreadList
-Disallow: /m/search/ajax/getUnreadList
-Disallow: /m/store/ajax/getUnreadList
-Disallow: /m/diy/ajax/getUnreadList
-Disallow: /m/ajax/getTradeIn
 
 ################ MOBILE - END ################
 

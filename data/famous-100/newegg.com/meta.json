@@ -3,8 +3,8 @@
   "robots_url": "https://newegg.com/robots.txt",
   "final_url": "https://www.newegg.com/robots.txt",
   "http_status": 200,
-  "bytes": 4596,
-  "fetched_at": "2026-09-18T09:44:01.000Z",
+  "bytes": 3215,
+  "fetched_at": "2026-12-21T10:34:41.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false
