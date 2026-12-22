@@ -1,7 +1,7 @@
 User-agent: *
 
 #Temporary launch entries
-
+Disallow: /qr/
 Disallow: *.less$
 Disallow: /di/idp/dwa/
 Disallow: /dci/idp/dwa/
@@ -1171,4 +1171,4 @@ Sitemap: https://www.dell.com/index-video-xml-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-downloads-dell-pdfs-sitemap.xml.gz
 Sitemap: https://www.dell.com/index-dt-sitemap.xml.gz
 
-# Last Modified on 2026 Dec 17th, 4:26AM CST
+# Last Modified on 2026 Dec 18th, 1:15AM CST

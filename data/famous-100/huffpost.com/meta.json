@@ -3,8 +3,8 @@
   "robots_url": "https://huffpost.com/robots.txt",
   "final_url": "https://www.huffpost.com/robots.txt",
   "http_status": 200,
-  "bytes": 2562,
-  "fetched_at": "2026-09-17T12:11:37.000Z",
+  "bytes": 2521,
+  "fetched_at": "2026-12-22T10:13:19.000Z",
   "redirects": 1,
   "unavailable": false,
   "html": false

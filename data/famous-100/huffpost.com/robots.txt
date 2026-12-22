@@ -56,9 +56,6 @@ Disallow: /
 User-agent: GPTBot
 Disallow: /
 
-User-agent: Google-Extended
-Disallow: /
-
 User-agent: Googlebot
 Allow: /
 Disallow: /*?*err_code=404
