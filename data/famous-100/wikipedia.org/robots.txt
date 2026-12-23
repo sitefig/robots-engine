@@ -137,19 +137,15 @@ Crawl-delay: 5
 # bot supports such a thing using the 'Crawl-delay' or another
 # instruction, please let us know.
 #
-# There is a special exception for API mobileview to allow dynamic
-# mobile web & app views to load section content.
-# These views aren't HTTP-cached but use parser cache aggressively
-# and don't expose Special-pages and other uncached content.
+# Exempt REST API documentation, located at /api/rest_v1/?doc.
 #
-# Another exception is for REST API documentation, located at
-# /api/rest_v1/?doc.
+# Exempt Special:Redirect/page for SEO, used by media link sharing (T428296).
 #
 User-agent: *
-Allow: /w/api.php?action=mobileview&
 Allow: /w/load.php?
 Allow: /api/rest_v1/?doc
 Allow: /w/rest.php/site/v1/sitemap
+Allow: /wiki/Special:Redirect/page/
 Disallow: /w/
 Disallow: /api/
 Disallow: /trap/
@@ -431,12 +427,22 @@ Sitemap: https://en.wikipedia.org/w/rest.php/site/v1/sitemap/0
 #
 #
 # Localisable part of robots.txt for en.wikipedia.org
+# 
 #
 # Edit at https://en.wikipedia.org/w/index.php?title=MediaWiki:Robots.txt&action=edit
 # Don't add newlines here. All rules set here are active for every user-agent.
 #
 # Please check any changes using a syntax validator
 # Enter https://en.wikipedia.org/robots.txt as the URL to check.
+#
+#
+# ENGLISH WIKIPEDIA POLICIES FOR AGENTS:
+# User-Agent: *
+# AI-Agent-Policy: https://en.wikipedia.org/wiki/Wikipedia:AI_agent_policy
+# Robot-Policy: https://wikitech.wikimedia.org/wiki/Robot_policy
+#
+#
+#
 #
 # https://phabricator.wikimedia.org/T16075
 Disallow: /wiki/MediaWiki:Spam-blacklist
