@@ -32,6 +32,8 @@ Sitemap: https://www.booking.com/sitembk-airport-index.xml
 Sitemap: https://www.booking.com/sitembk-attractions-category-city-index.xml
 Sitemap: https://www.booking.com/sitembk-attractions-category-region-index.xml
 Sitemap: https://www.booking.com/sitembk-attractions-city-index.xml
+Sitemap: https://www.booking.com/sitembk-attractions-country-index.xml
+Sitemap: https://www.booking.com/sitembk-attractions-region-index.xml
 Sitemap: https://www.booking.com/sitembk-attractions-index.xml
 Sitemap: https://www.booking.com/sitembk-attractions-point-of-interest-index.xml
 Sitemap: https://www.booking.com/sitembk-attractions-subcategory-city-index.xml

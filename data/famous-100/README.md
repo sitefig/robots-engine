@@ -1,114 +1,114 @@
 # Tracked domains: AI crawler leaderboard
 
-*Updated 2026-12-23. Snapshots are in one directory per domain; git history is the change log.*
+*Updated 2026-12-24. Snapshots are in one directory per domain; git history is the change log.*
 
 | Crawler | Blocked | Restricted | Open |
 | --- | ---: | ---: | ---: |
-| GPTBot | 22 (11%) | 123 | 50 |
-| ClaudeBot | 30 (15%) | 118 | 47 |
-| Google-Extended | 18 (9%) | 130 | 47 |
-| Applebot-Extended | 26 (13%) | 124 | 45 |
-| CCBot | 31 (16%) | 119 | 45 |
-| Bytespider | 33 (17%) | 117 | 45 |
-| meta-externalagent | 25 (13%) | 124 | 46 |
-| Amazonbot | 26 (13%) | 121 | 48 |
-| Diffbot | 28 (14%) | 122 | 45 |
-| cohere-ai | 27 (14%) | 123 | 45 |
-| Omgilibot | 27 (14%) | 123 | 45 |
-| OAI-SearchBot (SearchGPT) | 11 (6%) | 136 | 48 |
-| ChatGPT-User | 14 (7%) | 133 | 48 |
-| Claude-SearchBot | 18 (9%) | 130 | 47 |
-| Claude-User | 19 (10%) | 130 | 46 |
-| PerplexityBot | 20 (10%) | 127 | 48 |
-| Perplexity-User | 19 (10%) | 129 | 47 |
-| DuckAssistBot | 19 (10%) | 130 | 46 |
-| YouBot | 23 (12%) | 126 | 46 |
-| Claude-Web | 22 (11%) | 127 | 46 |
-| Facebookbot | 22 (11%) | 128 | 45 |
-| GoogleOther | 16 (8%) | 134 | 45 |
-| ImageSiftBot | 20 (10%) | 129 | 46 |
-| meta-externalfetcher | 18 (9%) | 131 | 46 |
-| TimpiBot | 23 (12%) | 126 | 46 |
-| AI2Bot | 19 (10%) | 130 | 46 |
-| VelenPublicWebCrawler | 15 (8%) | 134 | 46 |
-| Webzio-Extended | 19 (10%) | 130 | 46 |
-| ICC-Crawler | 17 (9%) | 133 | 45 |
-| img2dataset | 17 (9%) | 132 | 46 |
-| AI2Bot-Dolma | 20 (10%) | 129 | 46 |
-| FriendlyCrawler | 17 (9%) | 132 | 46 |
-| Kangaroo Bot | 16 (8%) | 133 | 46 |
-| iAskSpider | 16 (8%) | 133 | 46 |
-| Sidetrade Indexer Bot | 14 (7%) | 135 | 46 |
-| MistralAI-User | 18 (9%) | 132 | 45 |
-| Google-CloudVertexBot | 20 (10%) | 129 | 46 |
-| PanguBot | 20 (10%) | 129 | 46 |
-| Cohere-Training-Data-Crawler | 18 (9%) | 131 | 46 |
-| TikTokSpider | 11 (6%) | 136 | 48 |
-| PhindBot | 13 (7%) | 136 | 46 |
-| Brightbot | 18 (9%) | 131 | 46 |
-| Novellum | 10 (5%) | 139 | 46 |
-| Gemini-Deep-Research | 14 (7%) | 135 | 46 |
-| GoogleOther-Image | 16 (8%) | 134 | 45 |
-| GoogleOther-Video | 16 (8%) | 134 | 45 |
-| amzn-SearchBot | 15 (8%) | 133 | 47 |
-| AddSearchBot | 13 (7%) | 136 | 46 |
-| AI2Bot-DeepResearchEval | 13 (7%) | 136 | 46 |
-| aiHitBot | 13 (7%) | 136 | 46 |
-| AIWebIndex | 11 (6%) | 138 | 46 |
-| amazon-kendra | 11 (6%) | 138 | 46 |
-| amazon-QBusiness | 12 (6%) | 137 | 46 |
-| Amzn-User | 14 (7%) | 135 | 46 |
-| Andibot | 13 (7%) | 136 | 46 |
-| Anomura | 13 (7%) | 136 | 46 |
-| atlassian-bot | 14 (7%) | 136 | 45 |
-| AzureAI-SearchBot | 11 (6%) | 138 | 46 |
-| Bravebot | 13 (7%) | 136 | 46 |
-| Channel3Bot | 13 (7%) | 136 | 46 |
-| ChatGLM-Spider | 13 (7%) | 136 | 46 |
-| Cloudflare-AutoRAG | 13 (7%) | 136 | 46 |
-| Cotoyogi | 15 (8%) | 135 | 45 |
-| DeepSeekBot | 14 (7%) | 135 | 46 |
-| Diffbot-User | 15 (8%) | 134 | 46 |
-| DoubaoBot | 11 (6%) | 138 | 46 |
-| ERNIEBot | 11 (6%) | 138 | 46 |
-| ExaSearchBot | 14 (7%) | 135 | 46 |
-| Factset_spyderbot | 14 (7%) | 135 | 46 |
-| GeistHaus-PageFetcher | 11 (6%) | 138 | 46 |
-| GoogleAgent-URLContext | 11 (6%) | 138 | 46 |
-| HenkBot | 11 (6%) | 138 | 46 |
-| ISSCyberRiskCrawler | 15 (8%) | 134 | 46 |
-| kagi-fetcher | 11 (6%) | 138 | 46 |
-| KeenableBot | 11 (6%) | 138 | 46 |
-| Kimi-SearchBot | 11 (6%) | 138 | 46 |
-| Kimi-User | 12 (6%) | 138 | 45 |
-| KimiBot | 12 (6%) | 138 | 45 |
-| KlaviyoAIBot | 13 (7%) | 136 | 46 |
-| laion-huggingface-processor | 13 (7%) | 136 | 46 |
-| LAIONDownloader | 10 (5%) | 139 | 46 |
-| LinerBot | 13 (7%) | 136 | 46 |
-| Linguee Bot | 10 (5%) | 139 | 46 |
-| LinkupBot | 14 (7%) | 135 | 46 |
-| meta-webindexer | 16 (8%) | 133 | 46 |
-| MistralAI-Index | 11 (6%) | 138 | 46 |
-| MistralAI-Training | 13 (7%) | 137 | 45 |
-| NotebookLM | 14 (7%) | 136 | 45 |
-| Panscient | 12 (6%) | 137 | 46 |
-| Poggio-Citations | 13 (7%) | 136 | 46 |
-| Poseidon Research Crawler | 13 (7%) | 136 | 46 |
-| QualifiedBot | 13 (7%) | 137 | 45 |
-| Querit-SearchBot | 11 (6%) | 138 | 46 |
-| QueritBot | 11 (6%) | 138 | 46 |
-| QwenBot | 11 (6%) | 138 | 46 |
-| SBIntuitionsBot | 14 (7%) | 135 | 46 |
-| Shap-User | 13 (7%) | 136 | 46 |
-| ShapBot | 17 (9%) | 132 | 46 |
-| TavilyBot | 15 (8%) | 134 | 46 |
-| TerraCotta | 13 (7%) | 136 | 46 |
-| TongyiBot | 11 (6%) | 138 | 46 |
-| UseAI | 11 (6%) | 138 | 46 |
-| YandexAdditional | 15 (8%) | 134 | 46 |
-| YiyanBot | 11 (6%) | 138 | 46 |
-| ZanistaBot | 13 (7%) | 136 | 46 |
+| GPTBot | 22 (11%) | 125 | 49 |
+| ClaudeBot | 30 (15%) | 120 | 46 |
+| Google-Extended | 18 (9%) | 132 | 46 |
+| Applebot-Extended | 26 (13%) | 126 | 44 |
+| CCBot | 31 (16%) | 121 | 44 |
+| Bytespider | 33 (17%) | 119 | 44 |
+| meta-externalagent | 25 (13%) | 126 | 45 |
+| Amazonbot | 26 (13%) | 123 | 47 |
+| Diffbot | 28 (14%) | 124 | 44 |
+| cohere-ai | 27 (14%) | 125 | 44 |
+| Omgilibot | 27 (14%) | 125 | 44 |
+| OAI-SearchBot (SearchGPT) | 11 (6%) | 138 | 47 |
+| ChatGPT-User | 14 (7%) | 135 | 47 |
+| Claude-SearchBot | 18 (9%) | 132 | 46 |
+| Claude-User | 19 (10%) | 132 | 45 |
+| PerplexityBot | 20 (10%) | 129 | 47 |
+| Perplexity-User | 19 (10%) | 131 | 46 |
+| DuckAssistBot | 19 (10%) | 132 | 45 |
+| YouBot | 23 (12%) | 128 | 45 |
+| Claude-Web | 22 (11%) | 129 | 45 |
+| Facebookbot | 22 (11%) | 130 | 44 |
+| GoogleOther | 16 (8%) | 136 | 44 |
+| ImageSiftBot | 20 (10%) | 131 | 45 |
+| meta-externalfetcher | 18 (9%) | 133 | 45 |
+| TimpiBot | 23 (12%) | 128 | 45 |
+| AI2Bot | 19 (10%) | 132 | 45 |
+| VelenPublicWebCrawler | 15 (8%) | 136 | 45 |
+| Webzio-Extended | 19 (10%) | 132 | 45 |
+| ICC-Crawler | 17 (9%) | 135 | 44 |
+| img2dataset | 17 (9%) | 134 | 45 |
+| AI2Bot-Dolma | 20 (10%) | 131 | 45 |
+| FriendlyCrawler | 17 (9%) | 134 | 45 |
+| Kangaroo Bot | 16 (8%) | 135 | 45 |
+| iAskSpider | 16 (8%) | 135 | 45 |
+| Sidetrade Indexer Bot | 14 (7%) | 137 | 45 |
+| MistralAI-User | 18 (9%) | 134 | 44 |
+| Google-CloudVertexBot | 20 (10%) | 131 | 45 |
+| PanguBot | 20 (10%) | 131 | 45 |
+| Cohere-Training-Data-Crawler | 18 (9%) | 133 | 45 |
+| TikTokSpider | 11 (6%) | 138 | 47 |
+| PhindBot | 13 (7%) | 138 | 45 |
+| Brightbot | 18 (9%) | 133 | 45 |
+| Novellum | 10 (5%) | 141 | 45 |
+| Gemini-Deep-Research | 14 (7%) | 137 | 45 |
+| GoogleOther-Image | 16 (8%) | 136 | 44 |
+| GoogleOther-Video | 16 (8%) | 136 | 44 |
+| amzn-SearchBot | 15 (8%) | 135 | 46 |
+| AddSearchBot | 13 (7%) | 138 | 45 |
+| AI2Bot-DeepResearchEval | 13 (7%) | 138 | 45 |
+| aiHitBot | 13 (7%) | 138 | 45 |
+| AIWebIndex | 11 (6%) | 140 | 45 |
+| amazon-kendra | 11 (6%) | 140 | 45 |
+| amazon-QBusiness | 12 (6%) | 139 | 45 |
+| Amzn-User | 14 (7%) | 137 | 45 |
+| Andibot | 13 (7%) | 138 | 45 |
+| Anomura | 13 (7%) | 138 | 45 |
+| atlassian-bot | 14 (7%) | 138 | 44 |
+| AzureAI-SearchBot | 11 (6%) | 140 | 45 |
+| Bravebot | 13 (7%) | 138 | 45 |
+| Channel3Bot | 13 (7%) | 138 | 45 |
+| ChatGLM-Spider | 13 (7%) | 138 | 45 |
+| Cloudflare-AutoRAG | 13 (7%) | 138 | 45 |
+| Cotoyogi | 15 (8%) | 137 | 44 |
+| DeepSeekBot | 14 (7%) | 137 | 45 |
+| Diffbot-User | 15 (8%) | 136 | 45 |
+| DoubaoBot | 11 (6%) | 140 | 45 |
+| ERNIEBot | 11 (6%) | 140 | 45 |
+| ExaSearchBot | 14 (7%) | 137 | 45 |
+| Factset_spyderbot | 14 (7%) | 137 | 45 |
+| GeistHaus-PageFetcher | 11 (6%) | 140 | 45 |
+| GoogleAgent-URLContext | 11 (6%) | 140 | 45 |
+| HenkBot | 11 (6%) | 140 | 45 |
+| ISSCyberRiskCrawler | 15 (8%) | 136 | 45 |
+| kagi-fetcher | 11 (6%) | 140 | 45 |
+| KeenableBot | 11 (6%) | 140 | 45 |
+| Kimi-SearchBot | 11 (6%) | 140 | 45 |
+| Kimi-User | 12 (6%) | 140 | 44 |
+| KimiBot | 12 (6%) | 140 | 44 |
+| KlaviyoAIBot | 13 (7%) | 138 | 45 |
+| laion-huggingface-processor | 13 (7%) | 138 | 45 |
+| LAIONDownloader | 10 (5%) | 141 | 45 |
+| LinerBot | 13 (7%) | 138 | 45 |
+| Linguee Bot | 10 (5%) | 141 | 45 |
+| LinkupBot | 14 (7%) | 137 | 45 |
+| meta-webindexer | 16 (8%) | 135 | 45 |
+| MistralAI-Index | 11 (6%) | 140 | 45 |
+| MistralAI-Training | 13 (7%) | 139 | 44 |
+| NotebookLM | 14 (7%) | 138 | 44 |
+| Panscient | 12 (6%) | 139 | 45 |
+| Poggio-Citations | 13 (7%) | 138 | 45 |
+| Poseidon Research Crawler | 13 (7%) | 138 | 45 |
+| QualifiedBot | 13 (7%) | 139 | 44 |
+| Querit-SearchBot | 11 (6%) | 140 | 45 |
+| QueritBot | 11 (6%) | 140 | 45 |
+| QwenBot | 11 (6%) | 140 | 45 |
+| SBIntuitionsBot | 14 (7%) | 137 | 45 |
+| Shap-User | 13 (7%) | 138 | 45 |
+| ShapBot | 17 (9%) | 134 | 45 |
+| TavilyBot | 15 (8%) | 136 | 45 |
+| TerraCotta | 13 (7%) | 138 | 45 |
+| TongyiBot | 11 (6%) | 140 | 45 |
+| UseAI | 11 (6%) | 140 | 45 |
+| YandexAdditional | 15 (8%) | 136 | 45 |
+| YiyanBot | 11 (6%) | 140 | 45 |
+| ZanistaBot | 13 (7%) | 138 | 45 |
 
 | Domain | Category | GPTBot | ClaudeBot | Google-Extended | Applebot-Extended | CCBot | Bytespider | meta-externalagent | Amazonbot | Diffbot | cohere-ai | Omgilibot | OAI-SearchBot (SearchGPT) | ChatGPT-User | Claude-SearchBot | Claude-User | PerplexityBot | Perplexity-User | DuckAssistBot | YouBot | Claude-Web | Facebookbot | GoogleOther | ImageSiftBot | meta-externalfetcher | TimpiBot | AI2Bot | VelenPublicWebCrawler | Webzio-Extended | ICC-Crawler | img2dataset | AI2Bot-Dolma | FriendlyCrawler | Kangaroo Bot | iAskSpider | Sidetrade Indexer Bot | MistralAI-User | Google-CloudVertexBot | PanguBot | Cohere-Training-Data-Crawler | TikTokSpider | PhindBot | Brightbot | Novellum | Gemini-Deep-Research | GoogleOther-Image | GoogleOther-Video | amzn-SearchBot | AddSearchBot | AI2Bot-DeepResearchEval | aiHitBot | AIWebIndex | amazon-kendra | amazon-QBusiness | Amzn-User | Andibot | Anomura | atlassian-bot | AzureAI-SearchBot | Bravebot | Channel3Bot | ChatGLM-Spider | Cloudflare-AutoRAG | Cotoyogi | DeepSeekBot | Diffbot-User | DoubaoBot | ERNIEBot | ExaSearchBot | Factset_spyderbot | GeistHaus-PageFetcher | GoogleAgent-URLContext | HenkBot | ISSCyberRiskCrawler | kagi-fetcher | KeenableBot | Kimi-SearchBot | Kimi-User | KimiBot | KlaviyoAIBot | laion-huggingface-processor | LAIONDownloader | LinerBot | Linguee Bot | LinkupBot | meta-webindexer | MistralAI-Index | MistralAI-Training | NotebookLM | Panscient | Poggio-Citations | Poseidon Research Crawler | QualifiedBot | Querit-SearchBot | QueritBot | QwenBot | SBIntuitionsBot | Shap-User | ShapBot | TavilyBot | TerraCotta | TongyiBot | UseAI | YandexAdditional | YiyanBot | ZanistaBot | Issues | Sensitive paths |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: |
@@ -181,9 +181,9 @@
 | [Midjourney (midjourney.com)](./midjourney.com/robots.txt) (HTML page) | ai | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
 | [Stability AI (stability.ai)](./stability.ai/robots.txt) | ai | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 0 |
 | [Mistral AI (mistral.ai)](./mistral.ai/robots.txt) | ai | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
-| [Google DeepMind (deepmind.google)](./deepmind.google/robots.txt) | ai | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 4 | 0 |
+| [Google DeepMind (deepmind.google)](./deepmind.google/robots.txt) | ai | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
 | [Runway (runwayml.com)](./runwayml.com/robots.txt) | ai | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 1 | 0 |
-| [Shopify (shopify.com)](./shopify.com/robots.txt) (HTML page) | ecommerce | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
+| [Shopify (shopify.com)](./shopify.com/robots.txt) | ecommerce | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 0 |
 | [Walmart (walmart.com)](./walmart.com/robots.txt) | ecommerce | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 1 |
 | [eBay (ebay.com)](./ebay.com/robots.txt) | ecommerce | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 35 | 6 |
 | [Etsy (etsy.com)](./etsy.com/robots.txt) | ecommerce | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 30 | 0 |
@@ -261,6 +261,7 @@
 | [Berkshire Hathaway (berkshirehathaway.com)](./berkshirehathaway.com/robots.txt) (HTML page) | enterprise | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
 | [AT&T (att.com)](./att.com/robots.txt) | enterprise | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 3 | 4 |
 | [Verizon (verizon.com)](./verizon.com/robots.txt) | enterprise | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 0 |
+| [Ford (ford.com)](./ford.com/robots.txt) | enterprise | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 1 | 0 |
 | [General Motors (gm.com)](./gm.com/robots.txt) (HTML page) | enterprise | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | Open | 0 | 0 |
 | [Boeing (boeing.com)](./boeing.com/robots.txt) | enterprise | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 0 |
 | [Pfizer (pfizer.com)](./pfizer.com/robots.txt) | enterprise | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | Restricted | 0 | 7 |
