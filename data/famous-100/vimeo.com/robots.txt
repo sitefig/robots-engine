@@ -1016,6 +1016,7 @@ Allow: /features/
 Allow: /solutions/
 Allow: /product/
 Allow: /video-uploader
+Allow: /video-compressor
 Allow: /upgrade-plan
 Allow: /enterprise/
 Allow: /integrations/
@@ -1032,6 +1033,7 @@ Allow: /es/features/
 Allow: /es/solutions/
 Allow: /es/product/
 Allow: /es/video-uploader
+Allow: /es/video-compressor
 Allow: /es/enterprise/
 Allow: /es/integrations/
 Allow: /es/blog/
@@ -1047,6 +1049,7 @@ Allow: /fr/features/
 Allow: /fr/solutions/
 Allow: /fr/product/
 Allow: /fr/video-uploader
+Allow: /fr/video-compressor
 Allow: /fr/enterprise/
 Allow: /fr/integrations/
 Allow: /fr/blog/
@@ -1062,6 +1065,7 @@ Allow: /de/features/
 Allow: /de/solutions/
 Allow: /de/product/
 Allow: /de/video-uploader
+Allow: /de/video-compressor
 Allow: /de/enterprise/
 Allow: /de/integrations/
 Allow: /de/blog/
@@ -1077,6 +1081,7 @@ Allow: /pt-br/features/
 Allow: /pt-br/solutions/
 Allow: /pt-br/product/
 Allow: /pt-BR/video-uploader
+Allow: /pt-BR/video-compressor
 Allow: /pt-br/enterprise/
 Allow: /pt-br/integrations/
 Allow: /pt-br/blog/
@@ -1092,6 +1097,7 @@ Allow: /ko/features/
 Allow: /ko/solutions/
 Allow: /ko/product/
 Allow: /ko/video-uploader
+Allow: /ko/video-compressor
 Allow: /ko/enterprise/
 Allow: /ko/integrations/
 Allow: /ko/blog/
@@ -1107,6 +1113,8 @@ Allow: /jp/features/
 Allow: /jp/solutions/
 Allow: /jp/product/
 Allow: /jp/video-uploader
+Allow: /jp/video-compressor
+Allow: /zh-CN/video-compressor
 Allow: /jp/enterprise/
 Allow: /jp/integrations/
 Allow: /jp/blog/
@@ -1126,6 +1134,7 @@ Allow: /features/
 Allow: /solutions/
 Allow: /product/
 Allow: /video-uploader
+Allow: /video-compressor
 Allow: /upgrade-plan
 Allow: /enterprise/
 Allow: /integrations/
@@ -1142,6 +1151,7 @@ Allow: /es/features/
 Allow: /es/solutions/
 Allow: /es/product/
 Allow: /es/video-uploader
+Allow: /es/video-compressor
 Allow: /es/enterprise/
 Allow: /es/integrations/
 Allow: /es/blog/
@@ -1157,6 +1167,7 @@ Allow: /fr/features/
 Allow: /fr/solutions/
 Allow: /fr/product/
 Allow: /fr/video-uploader
+Allow: /fr/video-compressor
 Allow: /fr/enterprise/
 Allow: /fr/integrations/
 Allow: /fr/blog/
@@ -1172,6 +1183,7 @@ Allow: /de/features/
 Allow: /de/solutions/
 Allow: /de/product/
 Allow: /de/video-uploader
+Allow: /de/video-compressor
 Allow: /de/enterprise/
 Allow: /de/integrations/
 Allow: /de/blog/
@@ -1187,6 +1199,7 @@ Allow: /pt-br/features/
 Allow: /pt-br/solutions/
 Allow: /pt-br/product/
 Allow: /pt-BR/video-uploader
+Allow: /pt-BR/video-compressor
 Allow: /pt-br/enterprise/
 Allow: /pt-br/integrations/
 Allow: /pt-br/blog/
@@ -1202,6 +1215,7 @@ Allow: /ko/features/
 Allow: /ko/solutions/
 Allow: /ko/product/
 Allow: /ko/video-uploader
+Allow: /ko/video-compressor
 Allow: /ko/enterprise/
 Allow: /ko/integrations/
 Allow: /ko/blog/
@@ -1217,6 +1231,8 @@ Allow: /jp/features/
 Allow: /jp/solutions/
 Allow: /jp/product/
 Allow: /jp/video-uploader
+Allow: /jp/video-compressor
+Allow: /zh-CN/video-compressor
 Allow: /jp/enterprise/
 Allow: /jp/integrations/
 Allow: /jp/blog/
@@ -1238,6 +1254,7 @@ Allow: /features/
 Allow: /solutions/
 Allow: /product/
 Allow: /video-uploader
+Allow: /video-compressor
 Allow: /upgrade-plan
 Allow: /enterprise/
 Allow: /integrations/
@@ -1254,6 +1271,7 @@ Allow: /es/features/
 Allow: /es/solutions/
 Allow: /es/product/
 Allow: /es/video-uploader
+Allow: /es/video-compressor
 Allow: /es/enterprise/
 Allow: /es/integrations/
 Allow: /es/blog/
@@ -1269,6 +1287,7 @@ Allow: /fr/features/
 Allow: /fr/solutions/
 Allow: /fr/product/
 Allow: /fr/video-uploader
+Allow: /fr/video-compressor
 Allow: /fr/enterprise/
 Allow: /fr/integrations/
 Allow: /fr/blog/
@@ -1284,6 +1303,7 @@ Allow: /de/features/
 Allow: /de/solutions/
 Allow: /de/product/
 Allow: /de/video-uploader
+Allow: /de/video-compressor
 Allow: /de/enterprise/
 Allow: /de/integrations/
 Allow: /de/blog/
@@ -1299,6 +1319,7 @@ Allow: /pt-br/features/
 Allow: /pt-br/solutions/
 Allow: /pt-br/product/
 Allow: /pt-BR/video-uploader
+Allow: /pt-BR/video-compressor
 Allow: /pt-br/enterprise/
 Allow: /pt-br/integrations/
 Allow: /pt-br/blog/
@@ -1314,6 +1335,7 @@ Allow: /ko/features/
 Allow: /ko/solutions/
 Allow: /ko/product/
 Allow: /ko/video-uploader
+Allow: /ko/video-compressor
 Allow: /ko/enterprise/
 Allow: /ko/integrations/
 Allow: /ko/blog/
@@ -1329,6 +1351,8 @@ Allow: /jp/features/
 Allow: /jp/solutions/
 Allow: /jp/product/
 Allow: /jp/video-uploader
+Allow: /jp/video-compressor
+Allow: /zh-CN/video-compressor
 Allow: /jp/enterprise/
 Allow: /jp/integrations/
 Allow: /jp/blog/
