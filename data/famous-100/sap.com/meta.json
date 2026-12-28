@@ -2,10 +2,10 @@
   "domain": "sap.com",
   "robots_url": "https://sap.com/robots.txt",
   "final_url": "https://www.sap.com/robots.txt",
-  "http_status": 200,
-  "bytes": 4628,
-  "fetched_at": "2026-12-10T18:10:27.000Z",
-  "redirects": 1,
-  "unavailable": false,
+  "http_status": 301,
+  "bytes": 0,
+  "fetched_at": "2026-12-28T11:30:10.000Z",
+  "redirects": 6,
+  "unavailable": true,
   "html": false
 }
