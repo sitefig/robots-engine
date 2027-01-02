@@ -1,6 +1,6 @@
 # Tracked domains: AI crawler leaderboard
 
-*Updated 2027-01-01. Snapshots are in one directory per domain; git history is the change log.*
+*Updated 2027-01-02. Snapshots are in one directory per domain; git history is the change log.*
 
 | Crawler | Blocked | Restricted | Open |
 | --- | ---: | ---: | ---: |
